@@ -1,0 +1,2 @@
+PASS T09 firstZ=-1 done=51 exit=54 pulse=55 pdOn=54 pdOff=126 newZ=1130 permit=1141 bus=1205 bothLS=1208 coreX=1243 coreY=1243 run=1246 earlyProbe=0 clcAfterZ=1136 cause=0
+sim/tb_top.v:320: $finish called at 31775000 (1ps)

@@ -1,0 +1,18 @@
+﻿PAD或范围,信号,位宽,外测方向,照片依据,本版处理
+gpio_x[0],scan_enable,1,外入,pad_bist 514–519,正常模式选0。片内移位另发命令
+gpio_x[1],scan_rst_n,1,外入,pad_bist 521–526,正常模式选0。确认下游复位覆盖
+gpio_x[2],scan_clk,1,外入,pad_bist 528–533,正常模式选0。无法作为无外测仪时的捕获源
+gpio_x[3],model_sel,1,外入,pad_bist 535–540,外测低时选0。single_include 872–873 在 test_mode=1 时以 0 选 CPU MBIST、1 选 CPU scan。待核对 Lane 实参
+gpio_x[4],edt_updata,1,外入,pad_bist 542–547,按原名抄录。EDT配置待确认
+gpio_x[8:5],ddr_scanmode_x / ddr_scanen_x / ddr_scan_resetn_x / ddr_scanclk_x,4,外入,pad_bist 549–575,DDR独立接口
+gpio_y[8:5],ddr_scanmode_y / ddr_scanen_y / ddr_scan_resetn_y / ddr_scanclk_y,4,外入,pad_bist 753–779,DDR独立接口
+X/Y [15:9],ddr_scanin_x / ddr_scanin_y,各7,外入,pad_bist 577–604 与 781–808,独立于通用scan
+gpio_y[24:16],scanin[8:0],9,外入,pad_bist 810–837,按位减16。正常模式选0。不可推断内部链数
+gpio_x[24:16],u_scanout.I1,9,外出,pad_bist 606–631,测试数据逐位为常零。未见链尾连接
+X/Y [31:25],ddr_scanout_x / ddr_scanout_y,各7,外出,pad_bist 633–658 与 839–864,DDR独立SO
+gpio_y[0],mbist_tdo,1,外出注释,pad_bist 668 附近,原MBIST接口。数据连接待核
+gpio_y[4:1],mbist_bscan_scan_trst_n / tms / tdi / tck,4,外入,pad_bist 711–751,保留原外测功能。正常TRST受done及8拍延时控制
+拟增X/Y,lbist_select / ist_test_ack_i,各2,请求出确认入,hookup.v,bit0选X。bit1选Y。退出时确认归零
+拟增X/Y,lbist_shift_cmd / lbist_capture_cmd,各2,到DFT,hookup.v,单周期使能。由DFT产生准确边沿
+拟增X/Y,lbist_si_x / lbist_si_y,各IST_CHAINS,到DFT,hookup.v,仅选中侧数据有效
+拟增X/Y,lbist_so_x / lbist_so_y,各IST_CHAINS,来自DFT,hookup.v,真实链尾。直连无额外延迟是当前假设

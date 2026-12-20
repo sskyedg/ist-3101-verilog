@@ -1,0 +1,21 @@
+VCD info: dumpfile lock.vcd opened for output.
+APB K00 RUN x=00000001 y=00000003
+PASS K00 strict=0 inside=1 old=1139 done=2083 bus=3237 windXY=16,390 allYX=01 timeoutYX=10 errAt=3304 cpu=3326 core=3342 run=3345 fail=-1 cause=0
+APB K01 RUN x=00000001 y=00000001
+PASS K01 strict=0 inside=1 old=1139 done=2083 bus=3237 windXY=16,16 allYX=11 timeoutYX=00 errAt=-1 cpu=3259 core=3275 run=3278 fail=-1 cause=0
+APB K02 RUN x=00000001 y=00000001
+PASS K02 strict=0 inside=1 old=1139 done=2083 bus=3237 windXY=16,389 allYX=11 timeoutYX=00 errAt=-1 cpu=3325 core=3341 run=3344 fail=-1 cause=0
+APB K03 RUN x=00000001 y=00000003
+PASS K03 strict=0 inside=1 old=1139 done=2083 bus=3237 windXY=16,390 allYX=11 timeoutYX=10 errAt=3304 cpu=3326 core=3342 run=3345 fail=-1 cause=0
+PASS K04 strict=1 inside=1 old=1139 done=2083 bus=3237 windXY=16,390 allYX=01 timeoutYX=10 errAt=3304 cpu=-1 core=-1 run=-1 fail=3309 cause=1
+APB K05 RUN x=00000001 y=00000001
+PASS K05 strict=1 inside=1 old=1139 done=2083 bus=3237 windXY=16,389 allYX=11 timeoutYX=00 errAt=-1 cpu=3326 core=3342 run=3345 fail=-1 cause=0
+PASS K06 strict=1 inside=1 old=1139 done=2083 bus=3237 windXY=16,390 allYX=11 timeoutYX=10 errAt=3304 cpu=-1 core=-1 run=-1 fail=3309 cause=1
+PASS K07 strict=1 inside=1 old=1139 done=2083 bus=3237 windXY=390,16 allYX=10 timeoutYX=01 errAt=3304 cpu=-1 core=-1 run=-1 fail=3309 cause=1
+PASS K08 strict=1 inside=0 old=1139 done=2083 bus=3237 windXY=16,390 allYX=01 timeoutYX=10 errAt=3304 cpu=-1 core=-1 run=-1 fail=3309 cause=1
+PASS K09 strict=1 inside=1 old=1139 done=2083 bus=3237 windXY=390,390 allYX=00 timeoutYX=11 errAt=3304 cpu=-1 core=-1 run=-1 fail=3309 cause=1
+PASS K10 strict=1 inside=1 old=1139 done=2083 bus=3237 windXY=16,0 allYX=11 timeoutYX=00 errAt=-1 cpu=-1 core=-1 run=-1 fail=3426 cause=5
+PASS K11 each of 15 inputs required, enable falling at old 390, sticky timeout and clear
+APB K12 RUN x=00000001 y=00000021
+PASS K12 strict=1 inside=1 old=1139 done=2083 bus=3237 windXY=16,16 allYX=11 timeoutYX=00 errAt=-1 cpu=3259 core=3275 run=3278 fail=-1 cause=0
+./sim/inc/lock_cases.v:199: $finish called at 1008575000 (1ps)

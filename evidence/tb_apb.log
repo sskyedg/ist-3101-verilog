@@ -1,0 +1,27 @@
+VCD info: dumpfile apb.vcd opened for output.
+PASS A00 reset and waiting
+PASS A01 local X timeout before peer done
+PASS A02 local completion with inside disabled
+PASS A03 peer sees done without local timeout
+BIT done_index=0 c8_bit=2
+BIT done_index=1 c8_bit=3
+BIT done_index=2 c8_bit=4
+BIT done_index=3 c8_bit=8
+BIT done_index=4 c8_bit=10
+BIT done_index=5 c8_bit=11
+BIT done_index=6 c8_bit=14
+BIT done_index=7 c8_bit=15
+BIT done_index=8 c8_bit=12
+BIT done_index=9 c8_bit=13
+BIT done_index=10 c8_bit=5
+BIT done_index=11 c8_bit=6
+BIT done_index=12 c8_bit=9
+BIT done_index=13 c8_bit=7
+BIT done_index=14 c8_bit=16
+PASS A04 all 15 IP errors on each lane
+PASS A05 all flags and reserved zeros
+PASS A06 mode, lane ID and opaque IST result
+PASS A07 write and idle do not sample PRDATA
+PASS A08 setup samples, access holds
+PASS A09 resampling after APB reset with sticky AXI source
+sim/tb_apb.v:95: $finish called at 2800000 (1ps)

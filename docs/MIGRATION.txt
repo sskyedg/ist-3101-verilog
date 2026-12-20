@@ -1,0 +1,36 @@
+v0.4.9 迁移核对记录
+
+比较 v0.4.8 和当前版的 RTL。展开合写的 ANSI 端口声明，去掉行注释及空白后比较文本。
+这项比较仅适用于本工程，不替代形式等价验证。
+
+PASS  rtl/ist_3101.v    1 个模块
+PASS  rtl/ist_cpu_dft_ctrl.v    1 个模块
+PASS  rtl/ist_lane_start.v    1 个模块
+PASS  rtl/ist_lbist_top.v    1 个模块
+PASS  rtl/ist_lockstep_guard.v    1 个模块
+PASS  rtl/ist_scan_bridge.v    1 个模块
+PASS  rtl/ist_status40.v    2 个模块
+PASS  rtl/lbist_engine.v    1 个模块
+
+比较两版测试台输出的 PASS、APB、BIT 行，忽略模拟器路径和结束提示。
+PASS  tb.log    36 项
+PASS  tb_apb.log    10 项
+PASS  tb_cpu.log    8 项
+PASS  tb_fast_top.log    1 项
+PASS  tb_lane.log    9 项
+PASS  tb_leaf.log    10 项
+PASS  tb_lock.log    13 项
+PASS  tb_old_timeout.log    1 项
+PASS  tb_photo.log    13 项
+PASS  tb_restart.log    15 项
+PASS  tb_short.log    1 项
+PASS  tb_status.log    10 项
+PASS  tb_top.log    9 项
+PASS  leaf_edges.csv    逐字节相同
+PASS  edges.csv    逐字节相同
+
+编译选项为 -g2001 -gno-xtypes -gno-icarus-misc -Wall，显式指定每个测试顶层。
+测试台改用具名端口、定宽常量、显式 generate 区域和失败标记。
+链端模型在硬复位时清零 gate、leaf_se，避免初始化时 X 到 0 的下降沿误采样。
+测试台以 FAIL 标记配合 $finish 结束异常路径。run.py 同时核对进程状态、错误行和用例号。
+全部 136 项用例通过。负向用例通过表示测试台观察到了预期的保护行为。

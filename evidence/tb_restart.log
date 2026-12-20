@@ -1,0 +1,17 @@
+VCD info: dumpfile restart.vcd opened for output.
+PASS R00 done=151 pulse=155 width=5 count=1 clear=1 released=226 clk=1230 rst=1232 run=1235 cause=0 phase=4
+PASS R01 done=151 pulse=155 width=5 count=1 clear=1 released=226 clk=239 rst=241 run=244 cause=0 phase=4
+PASS R02 done=151 pulse=-1 width=0 count=0 clear=0 released=-1 clk=-1 rst=-1 run=-1 cause=5 phase=0
+PASS R03 done=151 pulse=155 width=2045 count=1 clear=0 released=-1 clk=-1 rst=-1 run=-1 cause=5 phase=1
+PASS R04 done=151 pulse=155 width=6 count=2 clear=1 released=-1 clk=-1 rst=-1 run=-1 cause=8 phase=3
+PASS R05 done=151 pulse=155 width=5 count=1 clear=0 released=-1 clk=-1 rst=-1 run=-1 cause=5 phase=2
+PASS R06 done=151 pulse=155 width=5 count=1 clear=0 released=-1 clk=-1 rst=-1 run=-1 cause=5 phase=2
+PASS R07 done=151 pulse=155 width=5 count=1 clear=0 released=-1 clk=-1 rst=-1 run=-1 cause=5 phase=2
+PASS R08 done=151 pulse=155 width=5 count=1 clear=1 released=226 clk=-1 rst=-1 run=-1 cause=5 phase=4
+PASS R09 done=151 pulse=155 width=5 count=1 clear=0 released=-1 clk=-1 rst=-1 run=-1 cause=5 phase=2
+PASS R10 done=151 pulse=155 width=5 count=1 clear=1 released=226 clk=-1 rst=-1 run=-1 cause=5 phase=4
+PASS R11 done=151 pulse=155 width=5 count=1 clear=1 released=226 clk=239 rst=241 run=244 cause=9 phase=4
+PASS R12 done=151 pulse=155 width=5 count=1 clear=1 released=226 clk=242 rst=244 run=247 cause=0 phase=4
+PASS R13 done=151 pulse=155 width=5 count=1 clear=1 released=226 clk=1230 rst=1232 run=1235 cause=0 phase=4
+PASS R14 done=306 pulse=310 width=5 count=1 clear=1 released=381 clk=394 rst=396 run=399 cause=0 phase=4
+sim/tb_restart.v:223: $finish called at 538250000 (1ps)

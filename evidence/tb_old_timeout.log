@@ -1,0 +1,2 @@
+PASS O00 default RG_CNT_NUM=1600000, done at edge 1600001, no response, status=80
+sim/tb_old_timeout.v:26: $finish called at 40000050000 (1ps)

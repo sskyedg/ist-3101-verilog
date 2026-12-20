@@ -1,0 +1,5 @@
+# Preserve original bytes for offline SHA256SUMS checks across platforms.
+* -text
+*.pdf binary
+*.vcd binary
+*.v linguist-language=Verilog

@@ -1,0 +1,10 @@
+VCD info: dumpfile cpu.vcd opened for output.
+PASS D00 shiftXY=0,0 captureXY=0,0 cmdY=0 done=-1 low=0 cause=5 first=1 run=0
+PASS D01 shiftXY=645,645 captureXY=128,128 cmdY=128 done=2085 low=5 cause=0 first=0 run=1
+PASS D02 shiftXY=0,0 captureXY=0,0 cmdY=0 done=-1 low=0 cause=0 first=0 run=0
+PASS D03 shiftXY=0,0 captureXY=0,0 cmdY=0 done=-1 low=0 cause=0 first=0 run=0
+PASS D04 shiftXY=645,0 captureXY=128,0 cmdY=0 done=-1 low=0 cause=5 first=1 run=0
+PASS D05 shiftXY=645,645 captureXY=128,128 cmdY=128 done=-1 low=0 cause=5 first=4 run=0
+PASS D06 shiftXY=645,645 captureXY=128,0 cmdY=128 done=-1 low=0 cause=7 first=2 run=0
+PASS D07 shiftXY=0,0 captureXY=0,0 cmdY=0 done=-1 low=0 cause=5 first=1 run=0
+./sim/inc/cpu_cases.v:164: $finish called at 389950000 (1ps)

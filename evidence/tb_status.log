@@ -1,0 +1,28 @@
+VCD info: dumpfile status40.vcd opened for output.
+PASS B00 word=000000a0 done=2083 modeExit=2086 pulseWidth=5 finalCause=0
+PASS B01 word=00000016 done=-1 modeExit=-1 pulseWidth=0 finalCause=6
+PASS B02 word=00000027 done=-1 modeExit=-1 pulseWidth=0 finalCause=7
+PASS B03 word=00000025 done=-1 modeExit=-1 pulseWidth=0 finalCause=5
+PASS B04 word=000000a0 done=2083 modeExit=2086 pulseWidth=5 finalCause=5
+PASS B05 ATE mode, no LBIST snapshot
+LEGACY flags=0 syn=000000c0 other=00000040
+LEGACY flags=1 syn=000000c1 other=00000041
+LEGACY flags=2 syn=000000c2 other=00000042
+LEGACY flags=3 syn=000000c3 other=00000043
+LEGACY flags=4 syn=000000c4 other=00000044
+LEGACY flags=5 syn=000000c5 other=00000045
+LEGACY flags=6 syn=000000c6 other=00000046
+LEGACY flags=7 syn=000000c7 other=00000047
+LEGACY flags=8 syn=000000c8 other=00000048
+LEGACY flags=9 syn=000000c9 other=00000049
+LEGACY flags=a syn=000000ca other=0000004a
+LEGACY flags=b syn=000000cb other=0000004b
+LEGACY flags=c syn=000000cc other=0000004c
+LEGACY flags=d syn=000000cd other=0000004d
+LEGACY flags=e syn=000000ce other=0000004e
+LEGACY flags=f syn=000000cf other=0000004f
+PASS B06 all 16 fail bitmaps, result before count, done after count
+PASS B07 shortened SYN_RTL limit 64, zero completions, word=80 at 65
+PASS B08 non-SYN_RTL word=80 at 1001
+PASS B09 local APB re-sample with POR-held snapshot
+./sim/inc/status_cases.v:247: $finish called at 509660000 (1ps)

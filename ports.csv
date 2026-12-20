@@ -1,0 +1,40 @@
+﻿名称,方向,位宽,建议对端,复位值或输入契约,语义与采样要求
+sys_clk_i,入,1,SYS_POR 已有口,持续,常开40 MHz。PLL二次复位期间保持
+power_rst_n_valid,入,1,SYS_POR 已有口,0,候选硬复位。内部异步置低同步撤销。先核对滤波宽度
+test_mode,入,1,nopad.test_mode_pad 来自 TOP.test_mode_i,稳定,0片内上电LBIST。1外部测试接管另行仲裁。复位撤销前确定
+pll_lked_Z,入,1,SYS_POR 已有口,0,系统资格汇总。二次PD内须采低且之后重新为高
+ist_done_reset_n_mon,入,1,SYS_POR 拟增,空闲1,内部ist_done_reset低有效原样回读。原移位链无复位
+pll_pd_mon,入,1,SYS_POR 拟增,高为PD命令,取pll_rst。两路共用一根命令线
+pll_guard_mon,入,1,SYS_POR 拟增,0,取pll_lked_tmp。重新计时到期
+pll_lock_mon,入,2,SYS_POR 拟增,宏规范待核,[0]cpu_pll_lock与[1]ddr_pll_lock原始反馈。PD内须同时见低
+ist_mbist_done,出,1,SYS_POR 已有输入及 nopad 输出,0,复用旧名。双侧通过退出并恢复后触发一次。保持至硬复位
+cfg_ok_i,入,1,配置核验,待确认,全轮及运行期保持，独立检查版本与配置
+iso_ok_i,入,1,隔离单元,待确认,启动至RESET完成前维持。首轮锁定不改变隔离
+trip_i,入,1,独立保护汇总,真实值,故障保持，紧急动作另走独立路径
+test_ack_i,入,2,X/Y DFT夹具,00,仅被选侧确认资源就绪，全程保持，退出后归零
+so_x_i,入,CHAINS,X链尾,首次不定,移位沿前值，链k连位k，同步时序数据
+so_y_i,入,CHAINS,Y链尾,首次不定,移位沿前值，链k连位k，同步时序数据
+restored_i,入,1,复位管理单元,0,收到restore_req后确认测试已退且功能复位已重建，锁存至POR。不能等待 test_mode 退出或锁步完成
+restart_phase_o,出,3,诊断,0,PLL阶段子状态0至4。故障后保持
+clk_ok_i,入,1,时钟管理单元,0,本轮clk_req后确认切换完成且时钟可用
+rst_done_i,入,2,两侧复位树,00,各侧功能复位同步撤销完成，持续监视
+isolate_o,出,1,隔离单元,1,业务隔离请求，RUN才低，独立紧急路径优先
+test_req_o,出,2,X/Y DFT夹具,00,仅一侧有权，01选X，10选Y
+scan_in_o,出,CHAINS,ist_scan_bridge,由SEED决定,桥只向选中侧转发数据
+shift_o,出,2,DFT时钟和模式控制,00,有效周期对选中侧施加一次40 MHz移位，不可直接作时钟
+capture_o,出,2,DFT时钟和模式控制,00,有效周期对选中侧施加一次40 MHz捕获，切勿在GAP或RET加脉冲
+restore_req_o,出,1,复位管理单元,0,请求退出并重建复位，已发出则保持到POR，不能直接持续压住功能复位
+clk_req_o,出,1,时钟管理单元,0,请求切换功能时钟，已发出则保持到POR
+rst_release_req_o,出,1,功能复位管理单元,0,请求释放，两侧各自同步，失败撤销
+run_o,出,1,业务准入逻辑,0,具备启动条件，不是物理防护的唯一依据
+fail_o,出,1,保护与诊断,0,首次采样错误后保持至POR
+done_o,出,2,诊断,00,成功或签名不符置位，其他故障不补位
+pass_o,出,2,诊断,00,仅签名匹配且无优先故障置位
+sig_x_o,出,32,诊断,0,done位0有效时为X本轮最终值
+sig_y_o,出,32,诊断,0,done位1有效时为Y本轮最终值
+state_o,出,4,诊断,0,见README
+first_state_o,出,4,诊断,0,fail_o有效时首错前状态
+cause_o,出,4,诊断,0,见README。同拍只记录一个原因
+lane_o,出,1,诊断,0,0为X，1为Y，退出后不能用于归咎PLL
+pattern_o,出,32,调试,0,从0数，DRAIN保持P减一
+bit_o,出,32,调试,0,移位期间从0至D减一，非首错快照

@@ -1,0 +1,15 @@
+VCD info: dumpfile photo.vcd opened for output.
+PASS P00 first_Z=1070 done=2083 eco=2086 pulse=2087 width=5 pd_on=2089 pd_off=2158 guard=3159 second_Z=3162 clk_req=3168 rst_req=3170 run=3173 cause=0 phase=4
+PASS P01 ATE ownership, IST idle
+PASS P02 first_Z=1068 done=2083 eco=2086 pulse=2087 width=5 pd_on=-1 pd_off=-1 guard=-1 second_Z=-1 clk_req=-1 rst_req=-1 run=-1 cause=5 phase=2
+PASS P03 first_Z=1070 done=2083 eco=2086 pulse=2087 width=5 pd_on=2089 pd_off=2158 guard=3159 second_Z=3162 clk_req=-1 rst_req=-1 run=-1 cause=5 phase=2
+PASS P04 first_Z=1070 done=2083 eco=2086 pulse=2087 width=5 pd_on=2089 pd_off=2158 guard=3159 second_Z=-1 clk_req=-1 rst_req=-1 run=-1 cause=5 phase=4
+PASS P05 first_Z=1070 done=2083 eco=2086 pulse=2087 width=5 pd_on=2089 pd_off=2158 guard=3159 second_Z=-1 clk_req=-1 rst_req=-1 run=-1 cause=5 phase=4
+PASS P06 first_Z=1070 done=-1 eco=-1 pulse=-1 width=0 pd_on=-1 pd_off=-1 guard=-1 second_Z=-1 clk_req=-1 rst_req=-1 run=-1 cause=11 phase=0
+PASS P07 first_Z=1070 done=2083 eco=2086 pulse=2087 width=5 pd_on=2089 pd_off=2158 guard=3159 second_Z=3162 clk_req=3168 rst_req=-1 run=-1 cause=5 phase=4
+PASS P08 first_Z=1070 done=2083 eco=2086 pulse=2087 width=5 pd_on=2089 pd_off=2158 guard=3159 second_Z=3162 clk_req=-1 rst_req=-1 run=-1 cause=5 phase=0
+PASS P09 first_Z=2640 done=3653 eco=3656 pulse=3657 width=5 pd_on=3659 pd_off=3728 guard=4729 second_Z=4732 clk_req=4738 rst_req=4740 run=4743 cause=0 phase=4
+PASS P10 first_Z=1070 done=2083 eco=2086 pulse=2087 width=5 pd_on=2089 pd_off=2158 guard=3159 second_Z=3162 clk_req=-1 rst_req=-1 run=-1 cause=5 phase=4
+PASS P11 first_Z=1070 done=2083 eco=2086 pulse=2087 width=5 pd_on=2089 pd_off=2158 guard=3159 second_Z=3162 clk_req=3168 rst_req=3170 run=3173 cause=9 phase=4
+PASS P12 first_Z=-1 done=2083 eco=2086 pulse=2087 width=5 pd_on=2089 pd_off=2158 guard=3159 second_Z=3162 clk_req=3168 rst_req=3170 run=3173 cause=0 phase=4
+sim/tb_photo.v:183: $finish called at 1125750000 (1ps)

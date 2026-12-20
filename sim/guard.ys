@@ -1,0 +1,9 @@
+read_verilog rtl/ist_lockstep_guard.v
+hierarchy -check -top ist_lockstep_guard
+proc
+opt
+check -assert
+select -assert-none t:$dlatch
+synth -noabc -top ist_lockstep_guard
+check -assert
+stat

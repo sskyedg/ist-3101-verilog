@@ -1,0 +1,11 @@
+VCD info: dumpfile lane.vcd opened for output.
+PASS S00 first_Z=1070 old_mod=1102 old_bus=1134 old_ist=1140 done=2083 req=3170 local=3173 mod=3205 bus=3237 ist=3243 cpuX=3259 coreX=3275 coreY=3275 run=3278 cause=0
+PASS S01 first_Z=1070 old_mod=1102 old_bus=1134 old_ist=1140 done=2083 req=3170 local=3173 mod=3205 bus=3237 ist=3243 cpuX=3259 coreX=3275 coreY=-1 run=-1 cause=5
+PASS S02 first_Z=-1 old_mod=-1 old_bus=-1 old_ist=-1 done=-1 req=-1 local=-1 mod=-1 bus=-1 ist=-1 cpuX=-1 coreX=-1 coreY=-1 run=-1 cause=6
+PASS S03 no launch through 3500 ticks ate=0 inter=1
+PASS S04 first_Z=1070 old_mod=1102 old_bus=-1 old_ist=-1 done=-1 req=-1 local=-1 mod=-1 bus=-1 ist=-1 cpuX=-1 coreX=-1 coreY=-1 run=-1 cause=11
+PASS S05 first_Z=1070 old_mod=1102 old_bus=1134 old_ist=1140 done=2083 req=3170 local=3173 mod=3205 bus=3237 ist=3243 cpuX=3259 coreX=3275 coreY=3275 run=3278 cause=9
+PASS S06 first_Z=1070 old_mod=1102 old_bus=1134 old_ist=1140 done=2083 req=3170 local=3173 mod=3205 bus=3237 ist=3243 cpuX=3259 coreX=3275 coreY=3328 run=3331 cause=0
+PASS S07 no launch through 3500 ticks ate=1 inter=1
+PASS S08 9-bit walk and command conflicts
+sim/tb_lane.v:244: $finish called at 565872000 (1ps)

@@ -1,0 +1,9 @@
+read_verilog rtl/ist_cpu_dft_ctrl.v
+hierarchy -check -top ist_cpu_dft_ctrl
+proc
+opt
+check -assert
+select -assert-none t:$dlatch
+synth -noabc -top ist_cpu_dft_ctrl
+check -assert
+stat

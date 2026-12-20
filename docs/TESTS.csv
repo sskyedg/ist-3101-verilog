@@ -1,0 +1,137 @@
+﻿用例,仿真顶层,编译清单,主要激励或检查文件,v0.4.8 基线记录,v0.4.9 结果
+L00,tb,files/tb.f,sim/tb.v,cycles=156 cause=0 first=0 done=11 pass=11 sx=7fca3953 sy=7fca3953,PASS
+L01,tb,files/tb.f,sim/tb.v,cycles=72 cause=6 first=2 done=01 pass=00 sx=7fca3952 sy=00000000,PASS
+L02,tb,files/tb.f,sim/tb.v,cycles=144 cause=7 first=2 done=11 pass=01 sx=7fca3953 sy=7fca3952,PASS
+L03,tb,files/tb.f,sim/tb.v,cycles=2 cause=4 first=1 done=00 pass=00 sx=00000000 sy=00000000,PASS
+L04,tb,files/tb.f,sim/tb.v,cycles=13 cause=4 first=2 done=00 pass=00 sx=00000000 sy=00000000,PASS
+L05,tb,files/tb.f,sim/tb.v,cycles=82 cause=5 first=3 done=01 pass=01 sx=7fca3953 sy=00000000,PASS
+L06,tb,files/tb.f,sim/tb.v,cycles=155 cause=5 first=4 done=11 pass=11 sx=7fca3953 sy=7fca3953,PASS
+L07,tb,files/tb.f,sim/tb.v,cycles=12 cause=8 first=2 done=00 pass=00 sx=00000000 sy=00000000,PASS
+L08,tb,files/tb.f,sim/tb.v,cycles=158 cause=5 first=5 done=11 pass=11 sx=7fca3953 sy=7fca3953,PASS
+L09,tb,files/tb.f,sim/tb.v,cycles=158 cause=0 first=0 done=11 pass=11 sx=7fca3953 sy=7fca3953,PASS
+L10,tb,files/tb.f,sim/tb.v,cycles=164 cause=5 first=6 done=11 pass=11 sx=7fca3953 sy=7fca3953,PASS
+L11,tb,files/tb.f,sim/tb.v,cycles=165 cause=5 first=7 done=11 pass=11 sx=7fca3953 sy=7fca3953,PASS
+L12,tb,files/tb.f,sim/tb.v,cycles=157 cause=9 first=8 done=11 pass=11 sx=7fca3953 sy=7fca3953,PASS
+L13,tb,files/tb.f,sim/tb.v,cycles=157 cause=11 first=8 done=11 pass=11 sx=7fca3953 sy=7fca3953,PASS
+L14,tb,files/tb.f,sim/tb.v,cycles=80 cause=3 first=2 done=01 pass=01 sx=7fca3953 sy=00000000,PASS
+L15,tb,files/tb.f,sim/tb.v,cycles=150 cause=1 first=5 done=11 pass=11 sx=7fca3953 sy=7fca3953,PASS
+L16,tb,files/tb.f,sim/tb.v,cycles=2 cause=2 first=1 done=00 pass=00 sx=00000000 sy=00000000,PASS
+L17,tb,files/tb.f,sim/tb.v,cycles=1 cause=3 first=0 done=00 pass=00 sx=00000000 sy=00000000,PASS
+L18,tb,files/tb.f,sim/tb.v,cycles=18 cause=11 first=2 done=00 pass=00 sx=00000000 sy=00000000,PASS
+L19,tb,files/tb.f,sim/tb.v,cycles=157 cause=10 first=8 done=11 pass=11 sx=7fca3953 sy=7fca3953,PASS
+L20,tb,files/tb.f,sim/tb.v,cycles=155 cause=5 first=4 done=11 pass=11 sx=7fca3953 sy=7fca3953,PASS
+L21,tb,files/tb.f,sim/tb.v,cycles=164 cause=0 first=0 done=11 pass=11 sx=7fca3953 sy=7fca3953,PASS
+L22,tb,files/tb.f,sim/tb.v,cycles=158 cause=5 first=5 done=11 pass=11 sx=7fca3953 sy=7fca3953,PASS
+L23,tb,files/tb.f,sim/tb.v,cycles=159 cause=0 first=0 done=11 pass=11 sx=7fca3953 sy=7fca3953,PASS
+L24,tb,files/tb.f,sim/tb.v,cycles=144 cause=1 first=2 done=01 pass=01 sx=7fca3953 sy=00000000,PASS
+L25,tb,files/tb.f,sim/tb.v,cycles=159 cause=0 first=0 done=11 pass=11 sx=7fca3953 sy=7fca3953,PASS
+L26,tb,files/tb.f,sim/tb.v,cycles=11 cause=5 first=1 done=00 pass=00 sx=00000000 sy=00000000,PASS
+L27,tb,files/tb.f,sim/tb.v,cycles=73 cause=5 first=2 done=00 pass=00 sx=00000000 sy=00000000,PASS
+L28,tb,files/tb.f,sim/tb.v,cycles=1 cause=4 first=0 done=00 pass=00 sx=00000000 sy=00000000,PASS
+L29,tb,files/tb.f,sim/tb.v,cycles=157 cause=3 first=8 done=11 pass=11 sx=7fca3953 sy=7fca3953,PASS
+L30,tb,files/tb.f,sim/tb.v,cycles=155 cause=9 first=6 done=11 pass=11 sx=7fca3953 sy=7fca3953,PASS
+L31,tb,files/tb.f,sim/tb.v,cycles=156 cause=0 first=0 done=11 pass=11 sx=7fca3953 sy=7fca3953,PASS
+L33,tb,files/tb.f,sim/tb.v,cycles=144 cause=7 first=2 done=11 pass=01 sx=7fca3953 sy=7b0b24e6,PASS
+L34,tb,files/tb.f,sim/tb.v,cycles=5 cause=12 first=2 done=00 pass=00 sx=00000000 sy=00000000,PASS
+L35,tb,files/tb.f,sim/tb.v,cycles=144 cause=12 first=2 done=01 pass=01 sx=7fca3953 sy=00000000,PASS
+L36,tb,files/tb.f,sim/tb.v,cycles=72 cause=12 first=2 done=00 pass=00 sx=00000000 sy=00000000,PASS
+A00,tb_apb,files/tb_apb.f,sim/tb_apb.v,reset and waiting,PASS
+A01,tb_apb,files/tb_apb.f,sim/tb_apb.v,local X timeout before peer done,PASS
+A02,tb_apb,files/tb_apb.f,sim/tb_apb.v,local completion with inside disabled,PASS
+A03,tb_apb,files/tb_apb.f,sim/tb_apb.v,peer sees done without local timeout,PASS
+A04,tb_apb,files/tb_apb.f,sim/tb_apb.v,all 15 IP errors on each lane,PASS
+A05,tb_apb,files/tb_apb.f,sim/tb_apb.v,all flags and reserved zeros,PASS
+A06,tb_apb,files/tb_apb.f,sim/tb_apb.v,"mode, lane ID and opaque IST result",PASS
+A07,tb_apb,files/tb_apb.f,sim/tb_apb.v,write and idle do not sample PRDATA,PASS
+A08,tb_apb,files/tb_apb.f,sim/tb_apb.v,"setup samples, access holds",PASS
+A09,tb_apb,files/tb_apb.f,sim/tb_apb.v,resampling after APB reset with sticky AXI source,PASS
+D00,tb_cpu,files/tb_cpu.f,sim/inc/cpu_cases.v,"shiftXY=0,0 captureXY=0,0 cmdY=0 done=-1 low=0 cause=5 first=1 run=0",PASS
+D01,tb_cpu,files/tb_cpu.f,sim/inc/cpu_cases.v,"shiftXY=645,645 captureXY=128,128 cmdY=128 done=2085 low=5 cause=0 first=0 run=1",PASS
+D02,tb_cpu,files/tb_cpu.f,sim/inc/cpu_cases.v,"shiftXY=0,0 captureXY=0,0 cmdY=0 done=-1 low=0 cause=0 first=0 run=0",PASS
+D03,tb_cpu,files/tb_cpu.f,sim/inc/cpu_cases.v,"shiftXY=0,0 captureXY=0,0 cmdY=0 done=-1 low=0 cause=0 first=0 run=0",PASS
+D04,tb_cpu,files/tb_cpu.f,sim/inc/cpu_cases.v,"shiftXY=645,0 captureXY=128,0 cmdY=0 done=-1 low=0 cause=5 first=1 run=0",PASS
+D05,tb_cpu,files/tb_cpu.f,sim/inc/cpu_cases.v,"shiftXY=645,645 captureXY=128,128 cmdY=128 done=-1 low=0 cause=5 first=4 run=0",PASS
+D06,tb_cpu,files/tb_cpu.f,sim/inc/cpu_cases.v,"shiftXY=645,645 captureXY=128,0 cmdY=128 done=-1 low=0 cause=7 first=2 run=0",PASS
+D07,tb_cpu,files/tb_cpu.f,sim/inc/cpu_cases.v,"shiftXY=0,0 captureXY=0,0 cmdY=0 done=-1 low=0 cause=5 first=1 run=0",PASS
+T09,tb_fast_top,files/tb_fast_top.f,sim/tb_top.v,firstZ=-1 done=51 exit=54 pulse=55 pdOn=54 pdOff=126 newZ=1130 permit=1141 bus=1205 bothLS=1208 coreX=1243 coreY=1243 run=1246 earlyProbe=0 clcAfterZ=1136 cause=0,PASS
+S00,tb_lane,files/tb_lane.f,sim/tb_lane.v,first_Z=1070 old_mod=1102 old_bus=1134 old_ist=1140 done=2083 req=3170 local=3173 mod=3205 bus=3237 ist=3243 cpuX=3259 coreX=3275 coreY=3275 run=3278 cause=0,PASS
+S01,tb_lane,files/tb_lane.f,sim/tb_lane.v,first_Z=1070 old_mod=1102 old_bus=1134 old_ist=1140 done=2083 req=3170 local=3173 mod=3205 bus=3237 ist=3243 cpuX=3259 coreX=3275 coreY=-1 run=-1 cause=5,PASS
+S02,tb_lane,files/tb_lane.f,sim/tb_lane.v,first_Z=-1 old_mod=-1 old_bus=-1 old_ist=-1 done=-1 req=-1 local=-1 mod=-1 bus=-1 ist=-1 cpuX=-1 coreX=-1 coreY=-1 run=-1 cause=6,PASS
+S03,tb_lane,files/tb_lane.f,sim/tb_lane.v,no launch through 3500 ticks ate=0 inter=1,PASS
+S04,tb_lane,files/tb_lane.f,sim/tb_lane.v,first_Z=1070 old_mod=1102 old_bus=-1 old_ist=-1 done=-1 req=-1 local=-1 mod=-1 bus=-1 ist=-1 cpuX=-1 coreX=-1 coreY=-1 run=-1 cause=11,PASS
+S05,tb_lane,files/tb_lane.f,sim/tb_lane.v,first_Z=1070 old_mod=1102 old_bus=1134 old_ist=1140 done=2083 req=3170 local=3173 mod=3205 bus=3237 ist=3243 cpuX=3259 coreX=3275 coreY=3275 run=3278 cause=9,PASS
+S06,tb_lane,files/tb_lane.f,sim/tb_lane.v,first_Z=1070 old_mod=1102 old_bus=1134 old_ist=1140 done=2083 req=3170 local=3173 mod=3205 bus=3237 ist=3243 cpuX=3259 coreX=3275 coreY=3328 run=3331 cause=0,PASS
+S07,tb_lane,files/tb_lane.f,sim/tb_lane.v,no launch through 3500 ticks ate=1 inter=1,PASS
+S08,tb_lane,files/tb_lane.f,sim/tb_lane.v,9-bit walk and command conflicts,PASS
+C00,tb_leaf,files/tb_leaf.f,sim/inc/leaf_cases.v,"shiftXY=645,645 captureXY=128,128 capCmd=128,128 done=2092 low=5 cause=0 first=0 run=1",PASS
+C01,tb_leaf,files/tb_leaf.f,sim/inc/leaf_cases.v,"shiftXY=0,0 captureXY=0,0 capCmd=0,0 done=-1 low=0 cause=0 first=0 run=0",PASS
+C02,tb_leaf,files/tb_leaf.f,sim/inc/leaf_cases.v,"shiftXY=0,0 captureXY=0,0 capCmd=0,0 done=-1 low=0 cause=0 first=0 run=0",PASS
+C03,tb_leaf,files/tb_leaf.f,sim/inc/leaf_cases.v,"shiftXY=645,0 captureXY=128,0 capCmd=128,0 done=-1 low=0 cause=5 first=1 run=0",PASS
+C04,tb_leaf,files/tb_leaf.f,sim/inc/leaf_cases.v,"shiftXY=645,0 captureXY=128,0 capCmd=128,0 done=-1 low=0 cause=5 first=3 run=0",PASS
+C05,tb_leaf,files/tb_leaf.f,sim/inc/leaf_cases.v,"shiftXY=645,645 captureXY=128,127 capCmd=128,128 done=-1 low=0 cause=7 first=2 run=0",PASS
+C06,tb_leaf,files/tb_leaf.f,sim/inc/leaf_cases.v,"shiftXY=773,0 captureXY=0,0 capCmd=128,0 done=-1 low=0 cause=6 first=2 run=0",PASS
+C07,tb_leaf,files/tb_leaf.f,sim/inc/leaf_cases.v,"shiftXY=3,0 captureXY=0,0 capCmd=0,0 done=-1 low=0 cause=1 first=2 run=0",PASS
+C08,tb_leaf,files/tb_leaf.f,sim/inc/leaf_cases.v,"shiftXY=645,645 captureXY=128,128 capCmd=128,128 done=-1 low=0 cause=5 first=4 run=0",PASS
+C09,tb_leaf,files/tb_leaf.f,sim/inc/leaf_cases.v,"shiftXY=645,645 captureXY=128,128 capCmd=128,128 done=-1 low=0 cause=5 first=4 run=0",PASS
+K00,tb_lock,files/tb_lock.f,sim/inc/lock_cases.v,"strict=0 inside=1 old=1139 done=2083 bus=3237 windXY=16,390 allYX=01 timeoutYX=10 errAt=3304 cpu=3326 core=3342 run=3345 fail=-1 cause=0",PASS
+K01,tb_lock,files/tb_lock.f,sim/inc/lock_cases.v,"strict=0 inside=1 old=1139 done=2083 bus=3237 windXY=16,16 allYX=11 timeoutYX=00 errAt=-1 cpu=3259 core=3275 run=3278 fail=-1 cause=0",PASS
+K02,tb_lock,files/tb_lock.f,sim/inc/lock_cases.v,"strict=0 inside=1 old=1139 done=2083 bus=3237 windXY=16,389 allYX=11 timeoutYX=00 errAt=-1 cpu=3325 core=3341 run=3344 fail=-1 cause=0",PASS
+K03,tb_lock,files/tb_lock.f,sim/inc/lock_cases.v,"strict=0 inside=1 old=1139 done=2083 bus=3237 windXY=16,390 allYX=11 timeoutYX=10 errAt=3304 cpu=3326 core=3342 run=3345 fail=-1 cause=0",PASS
+K04,tb_lock,files/tb_lock.f,sim/inc/lock_cases.v,"strict=1 inside=1 old=1139 done=2083 bus=3237 windXY=16,390 allYX=01 timeoutYX=10 errAt=3304 cpu=-1 core=-1 run=-1 fail=3309 cause=1",PASS
+K05,tb_lock,files/tb_lock.f,sim/inc/lock_cases.v,"strict=1 inside=1 old=1139 done=2083 bus=3237 windXY=16,389 allYX=11 timeoutYX=00 errAt=-1 cpu=3326 core=3342 run=3345 fail=-1 cause=0",PASS
+K06,tb_lock,files/tb_lock.f,sim/inc/lock_cases.v,"strict=1 inside=1 old=1139 done=2083 bus=3237 windXY=16,390 allYX=11 timeoutYX=10 errAt=3304 cpu=-1 core=-1 run=-1 fail=3309 cause=1",PASS
+K07,tb_lock,files/tb_lock.f,sim/inc/lock_cases.v,"strict=1 inside=1 old=1139 done=2083 bus=3237 windXY=390,16 allYX=10 timeoutYX=01 errAt=3304 cpu=-1 core=-1 run=-1 fail=3309 cause=1",PASS
+K08,tb_lock,files/tb_lock.f,sim/inc/lock_cases.v,"strict=1 inside=0 old=1139 done=2083 bus=3237 windXY=16,390 allYX=01 timeoutYX=10 errAt=3304 cpu=-1 core=-1 run=-1 fail=3309 cause=1",PASS
+K09,tb_lock,files/tb_lock.f,sim/inc/lock_cases.v,"strict=1 inside=1 old=1139 done=2083 bus=3237 windXY=390,390 allYX=00 timeoutYX=11 errAt=3304 cpu=-1 core=-1 run=-1 fail=3309 cause=1",PASS
+K10,tb_lock,files/tb_lock.f,sim/inc/lock_cases.v,"strict=1 inside=1 old=1139 done=2083 bus=3237 windXY=16,0 allYX=11 timeoutYX=00 errAt=-1 cpu=-1 core=-1 run=-1 fail=3426 cause=5",PASS
+K11,tb_lock,files/tb_lock.f,sim/inc/lock_cases.v,"each of 15 inputs required, enable falling at old 390, sticky timeout and clear",PASS
+K12,tb_lock,files/tb_lock.f,sim/inc/lock_cases.v,"strict=1 inside=1 old=1139 done=2083 bus=3237 windXY=16,16 allYX=11 timeoutYX=00 errAt=-1 cpu=3259 core=3275 run=3278 fail=-1 cause=0",PASS
+O00,tb_old_timeout,files/tb_old_timeout.f,sim/tb_old_timeout.v,"default RG_CNT_NUM=1600000, done at edge 1600001, no response, status=80",PASS
+P00,tb_photo,files/tb_photo.f,sim/tb_photo.v,first_Z=1070 done=2083 eco=2086 pulse=2087 width=5 pd_on=2089 pd_off=2158 guard=3159 second_Z=3162 clk_req=3168 rst_req=3170 run=3173 cause=0 phase=4,PASS
+P01,tb_photo,files/tb_photo.f,sim/tb_photo.v,"ATE ownership, IST idle",PASS
+P02,tb_photo,files/tb_photo.f,sim/tb_photo.v,first_Z=1068 done=2083 eco=2086 pulse=2087 width=5 pd_on=-1 pd_off=-1 guard=-1 second_Z=-1 clk_req=-1 rst_req=-1 run=-1 cause=5 phase=2,PASS
+P03,tb_photo,files/tb_photo.f,sim/tb_photo.v,first_Z=1070 done=2083 eco=2086 pulse=2087 width=5 pd_on=2089 pd_off=2158 guard=3159 second_Z=3162 clk_req=-1 rst_req=-1 run=-1 cause=5 phase=2,PASS
+P04,tb_photo,files/tb_photo.f,sim/tb_photo.v,first_Z=1070 done=2083 eco=2086 pulse=2087 width=5 pd_on=2089 pd_off=2158 guard=3159 second_Z=-1 clk_req=-1 rst_req=-1 run=-1 cause=5 phase=4,PASS
+P05,tb_photo,files/tb_photo.f,sim/tb_photo.v,first_Z=1070 done=2083 eco=2086 pulse=2087 width=5 pd_on=2089 pd_off=2158 guard=3159 second_Z=-1 clk_req=-1 rst_req=-1 run=-1 cause=5 phase=4,PASS
+P06,tb_photo,files/tb_photo.f,sim/tb_photo.v,first_Z=1070 done=-1 eco=-1 pulse=-1 width=0 pd_on=-1 pd_off=-1 guard=-1 second_Z=-1 clk_req=-1 rst_req=-1 run=-1 cause=11 phase=0,PASS
+P07,tb_photo,files/tb_photo.f,sim/tb_photo.v,first_Z=1070 done=2083 eco=2086 pulse=2087 width=5 pd_on=2089 pd_off=2158 guard=3159 second_Z=3162 clk_req=3168 rst_req=-1 run=-1 cause=5 phase=4,PASS
+P08,tb_photo,files/tb_photo.f,sim/tb_photo.v,first_Z=1070 done=2083 eco=2086 pulse=2087 width=5 pd_on=2089 pd_off=2158 guard=3159 second_Z=3162 clk_req=-1 rst_req=-1 run=-1 cause=5 phase=0,PASS
+P09,tb_photo,files/tb_photo.f,sim/tb_photo.v,first_Z=2640 done=3653 eco=3656 pulse=3657 width=5 pd_on=3659 pd_off=3728 guard=4729 second_Z=4732 clk_req=4738 rst_req=4740 run=4743 cause=0 phase=4,PASS
+P10,tb_photo,files/tb_photo.f,sim/tb_photo.v,first_Z=1070 done=2083 eco=2086 pulse=2087 width=5 pd_on=2089 pd_off=2158 guard=3159 second_Z=3162 clk_req=-1 rst_req=-1 run=-1 cause=5 phase=4,PASS
+P11,tb_photo,files/tb_photo.f,sim/tb_photo.v,first_Z=1070 done=2083 eco=2086 pulse=2087 width=5 pd_on=2089 pd_off=2158 guard=3159 second_Z=3162 clk_req=3168 rst_req=3170 run=3173 cause=9 phase=4,PASS
+P12,tb_photo,files/tb_photo.f,sim/tb_photo.v,first_Z=-1 done=2083 eco=2086 pulse=2087 width=5 pd_on=2089 pd_off=2158 guard=3159 second_Z=3162 clk_req=3168 rst_req=3170 run=3173 cause=0 phase=4,PASS
+R00,tb_restart,files/tb_restart.f,sim/tb_restart.v,done=151 pulse=155 width=5 count=1 clear=1 released=226 clk=1230 rst=1232 run=1235 cause=0 phase=4,PASS
+R01,tb_restart,files/tb_restart.f,sim/tb_restart.v,done=151 pulse=155 width=5 count=1 clear=1 released=226 clk=239 rst=241 run=244 cause=0 phase=4,PASS
+R02,tb_restart,files/tb_restart.f,sim/tb_restart.v,done=151 pulse=-1 width=0 count=0 clear=0 released=-1 clk=-1 rst=-1 run=-1 cause=5 phase=0,PASS
+R03,tb_restart,files/tb_restart.f,sim/tb_restart.v,done=151 pulse=155 width=2045 count=1 clear=0 released=-1 clk=-1 rst=-1 run=-1 cause=5 phase=1,PASS
+R04,tb_restart,files/tb_restart.f,sim/tb_restart.v,done=151 pulse=155 width=6 count=2 clear=1 released=-1 clk=-1 rst=-1 run=-1 cause=8 phase=3,PASS
+R05,tb_restart,files/tb_restart.f,sim/tb_restart.v,done=151 pulse=155 width=5 count=1 clear=0 released=-1 clk=-1 rst=-1 run=-1 cause=5 phase=2,PASS
+R06,tb_restart,files/tb_restart.f,sim/tb_restart.v,done=151 pulse=155 width=5 count=1 clear=0 released=-1 clk=-1 rst=-1 run=-1 cause=5 phase=2,PASS
+R07,tb_restart,files/tb_restart.f,sim/tb_restart.v,done=151 pulse=155 width=5 count=1 clear=0 released=-1 clk=-1 rst=-1 run=-1 cause=5 phase=2,PASS
+R08,tb_restart,files/tb_restart.f,sim/tb_restart.v,done=151 pulse=155 width=5 count=1 clear=1 released=226 clk=-1 rst=-1 run=-1 cause=5 phase=4,PASS
+R09,tb_restart,files/tb_restart.f,sim/tb_restart.v,done=151 pulse=155 width=5 count=1 clear=0 released=-1 clk=-1 rst=-1 run=-1 cause=5 phase=2,PASS
+R10,tb_restart,files/tb_restart.f,sim/tb_restart.v,done=151 pulse=155 width=5 count=1 clear=1 released=226 clk=-1 rst=-1 run=-1 cause=5 phase=4,PASS
+R11,tb_restart,files/tb_restart.f,sim/tb_restart.v,done=151 pulse=155 width=5 count=1 clear=1 released=226 clk=239 rst=241 run=244 cause=9 phase=4,PASS
+R12,tb_restart,files/tb_restart.f,sim/tb_restart.v,done=151 pulse=155 width=5 count=1 clear=1 released=226 clk=242 rst=244 run=247 cause=0 phase=4,PASS
+R13,tb_restart,files/tb_restart.f,sim/tb_restart.v,done=151 pulse=155 width=5 count=1 clear=1 released=226 clk=1230 rst=1232 run=1235 cause=0 phase=4,PASS
+R14,tb_restart,files/tb_restart.f,sim/tb_restart.v,done=306 pulse=310 width=5 count=1 clear=1 released=381 clk=394 rst=396 run=399 cause=0 phase=4,PASS
+S09,tb_short,files/tb_short.f,sim/tb_lane.v,first_Z=1070 old_mod=1102 old_bus=1134 old_ist=1140 done=2083 req=3170 local=3173 mod=3205 bus=-1 ist=-1 cpuX=-1 coreX=-1 coreY=-1 run=-1 cause=5,PASS
+B00,tb_status,files/tb_status.f,sim/inc/status_cases.v,word=000000a0 done=2083 modeExit=2086 pulseWidth=5 finalCause=0,PASS
+B01,tb_status,files/tb_status.f,sim/inc/status_cases.v,word=00000016 done=-1 modeExit=-1 pulseWidth=0 finalCause=6,PASS
+B02,tb_status,files/tb_status.f,sim/inc/status_cases.v,word=00000027 done=-1 modeExit=-1 pulseWidth=0 finalCause=7,PASS
+B03,tb_status,files/tb_status.f,sim/inc/status_cases.v,word=00000025 done=-1 modeExit=-1 pulseWidth=0 finalCause=5,PASS
+B04,tb_status,files/tb_status.f,sim/inc/status_cases.v,word=000000a0 done=2083 modeExit=2086 pulseWidth=5 finalCause=5,PASS
+B05,tb_status,files/tb_status.f,sim/inc/status_cases.v,"ATE mode, no LBIST snapshot",PASS
+B06,tb_status,files/tb_status.f,sim/inc/status_cases.v,"all 16 fail bitmaps, result before count, done after count",PASS
+B07,tb_status,files/tb_status.f,sim/inc/status_cases.v,"shortened SYN_RTL limit 64, zero completions, word=80 at 65",PASS
+B08,tb_status,files/tb_status.f,sim/inc/status_cases.v,non-SYN_RTL word=80 at 1001,PASS
+B09,tb_status,files/tb_status.f,sim/inc/status_cases.v,local APB re-sample with POR-held snapshot,PASS
+T00,tb_top,files/tb_top.f,sim/tb_top.v,firstZ=1068 done=2083 exit=2086 pulse=2087 pdOn=2089 pdOff=2158 newZ=3162 permit=3173 bus=3237 bothLS=3240 coreX=3275 coreY=3275 run=3278 earlyProbe=1 clcAfterZ=3168 cause=0,PASS
+T01,tb_top,files/tb_top.f,sim/tb_top.v,firstZ=1068 done=2083 exit=2086 pulse=2087 pdOn=2089 pdOff=2158 newZ=3162 permit=3173 bus=3237 bothLS=-1 coreX=-1 coreY=-1 run=-1 earlyProbe=1 clcAfterZ=3168 cause=5,PASS
+T02,tb_top,files/tb_top.f,sim/tb_top.v,firstZ=1068 done=2083 exit=2086 pulse=2087 pdOn=2089 pdOff=2158 newZ=3162 permit=3173 bus=3237 bothLS=3240 coreX=3275 coreY=3275 run=3278 earlyProbe=1 clcAfterZ=3168 cause=0,PASS
+T03,tb_top,files/tb_top.f,sim/tb_top.v,firstZ=1068 done=2083 exit=2086 pulse=2087 pdOn=2089 pdOff=2158 newZ=3162 permit=3173 bus=3237 bothLS=-1 coreX=3275 coreY=-1 run=-1 earlyProbe=1 clcAfterZ=3168 cause=5,PASS
+T04,tb_top,files/tb_top.f,sim/tb_top.v,firstZ=1068 done=-1 exit=-1 pulse=-1 pdOn=-1 pdOff=-1 newZ=-1 permit=-1 bus=-1 bothLS=-1 coreX=-1 coreY=-1 run=-1 earlyProbe=0 clcAfterZ=-1 cause=7,PASS
+T05,tb_top,files/tb_top.f,sim/tb_top.v,external test owns interface,PASS
+T06,tb_top,files/tb_top.f,sim/tb_top.v,firstZ=1068 done=-1 exit=-1 pulse=-1 pdOn=-1 pdOff=-1 newZ=-1 permit=-1 bus=-1 bothLS=-1 coreX=-1 coreY=-1 run=-1 earlyProbe=0 clcAfterZ=-1 cause=5,PASS
+T07,tb_top,files/tb_top.f,sim/tb_top.v,firstZ=1068 done=2083 exit=2086 pulse=2087 pdOn=2089 pdOff=2158 newZ=3162 permit=3173 bus=3237 bothLS=3284 coreX=3319 coreY=3319 run=3322 earlyProbe=1 clcAfterZ=3168 cause=0,PASS
+T08,tb_top,files/tb_top.f,sim/tb_top.v,firstZ=1068 done=2083 exit=2086 pulse=2087 pdOn=2089 pdOff=2158 newZ=3162 permit=3173 bus=3237 bothLS=3240 coreX=3275 coreY=3275 run=3278 earlyProbe=1 clcAfterZ=3179 cause=0,PASS

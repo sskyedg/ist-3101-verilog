@@ -1,0 +1,11 @@
+VCD info: dumpfile top.vcd opened for output.
+PASS T00 firstZ=1068 done=2083 exit=2086 pulse=2087 pdOn=2089 pdOff=2158 newZ=3162 permit=3173 bus=3237 bothLS=3240 coreX=3275 coreY=3275 run=3278 earlyProbe=1 clcAfterZ=3168 cause=0
+PASS T01 firstZ=1068 done=2083 exit=2086 pulse=2087 pdOn=2089 pdOff=2158 newZ=3162 permit=3173 bus=3237 bothLS=-1 coreX=-1 coreY=-1 run=-1 earlyProbe=1 clcAfterZ=3168 cause=5
+PASS T02 firstZ=1068 done=2083 exit=2086 pulse=2087 pdOn=2089 pdOff=2158 newZ=3162 permit=3173 bus=3237 bothLS=3240 coreX=3275 coreY=3275 run=3278 earlyProbe=1 clcAfterZ=3168 cause=0
+PASS T03 firstZ=1068 done=2083 exit=2086 pulse=2087 pdOn=2089 pdOff=2158 newZ=3162 permit=3173 bus=3237 bothLS=-1 coreX=3275 coreY=-1 run=-1 earlyProbe=1 clcAfterZ=3168 cause=5
+PASS T04 firstZ=1068 done=-1 exit=-1 pulse=-1 pdOn=-1 pdOff=-1 newZ=-1 permit=-1 bus=-1 bothLS=-1 coreX=-1 coreY=-1 run=-1 earlyProbe=0 clcAfterZ=-1 cause=7
+PASS T05 external test owns interface
+PASS T06 firstZ=1068 done=-1 exit=-1 pulse=-1 pdOn=-1 pdOff=-1 newZ=-1 permit=-1 bus=-1 bothLS=-1 coreX=-1 coreY=-1 run=-1 earlyProbe=0 clcAfterZ=-1 cause=5
+PASS T07 firstZ=1068 done=2083 exit=2086 pulse=2087 pdOn=2089 pdOff=2158 newZ=3162 permit=3173 bus=3237 bothLS=3284 coreX=3319 coreY=3319 run=3322 earlyProbe=1 clcAfterZ=3168 cause=0
+PASS T08 firstZ=1068 done=2083 exit=2086 pulse=2087 pdOn=2089 pdOff=2158 newZ=3162 permit=3173 bus=3237 bothLS=3240 coreX=3275 coreY=3275 run=3278 earlyProbe=1 clcAfterZ=3179 cause=0
+sim/tb_top.v:320: $finish called at 697800000 (1ps)

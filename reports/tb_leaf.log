@@ -1,0 +1,12 @@
+VCD info: dumpfile leaf.vcd opened for output.
+PASS C00 shiftXY=645,645 captureXY=128,128 capCmd=128,128 done=2092 low=5 cause=0 first=0 run=1
+PASS C01 shiftXY=0,0 captureXY=0,0 capCmd=0,0 done=-1 low=0 cause=0 first=0 run=0
+PASS C02 shiftXY=0,0 captureXY=0,0 capCmd=0,0 done=-1 low=0 cause=0 first=0 run=0
+PASS C03 shiftXY=645,0 captureXY=128,0 capCmd=128,0 done=-1 low=0 cause=5 first=1 run=0
+PASS C04 shiftXY=645,0 captureXY=128,0 capCmd=128,0 done=-1 low=0 cause=5 first=3 run=0
+PASS C05 shiftXY=645,645 captureXY=128,127 capCmd=128,128 done=-1 low=0 cause=7 first=2 run=0
+PASS C06 shiftXY=773,0 captureXY=0,0 capCmd=128,0 done=-1 low=0 cause=6 first=2 run=0
+PASS C07 shiftXY=3,0 captureXY=0,0 capCmd=0,0 done=-1 low=0 cause=1 first=2 run=0
+PASS C08 shiftXY=645,645 captureXY=128,128 capCmd=128,128 done=-1 low=0 cause=5 first=4 run=0
+PASS C09 shiftXY=645,645 captureXY=128,128 capCmd=128,128 done=-1 low=0 cause=5 first=4 run=0
+./sim/inc/leaf_cases.v:213: $finish called at 496300000 (1ps)

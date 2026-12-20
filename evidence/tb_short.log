@@ -1,0 +1,2 @@
+PASS S09 first_Z=1070 old_mod=1102 old_bus=1134 old_ist=1140 done=2083 req=3170 local=3173 mod=3205 bus=-1 ist=-1 cpuX=-1 coreX=-1 coreY=-1 run=-1 cause=5
+sim/tb_lane.v:244: $finish called at 81250000 (1ps)

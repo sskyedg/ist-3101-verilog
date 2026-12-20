@@ -1,0 +1,41 @@
+HKSR3101 双 Lane 上电 IST / LBIST    v0.4.9    Verilog-2001
+=============================================================
+
+一、内网只有 Python 和 SimVision
+
+完整解压，进入 IST_3101_v049 目录，先运行
+
+    python3 -B check.py
+
+只使用 Python 3.6 及以上版本标准库。Windows 可把 python3 换成 python。
+脚本检查交付文件摘要、13 份日志中的 136 项测试记录，再按 VCD 和 CSV 复算两组模拟链签名。
+末行应以 PASS 开头。此操作无需安装软件，也不会重新仿真 RTL。
+如提示 changed，请用原始解压副本复查。开发时另存工作副本保留原始基线。
+
+如 SimVision 支持直接打开 VCD，先看 evidence/leaf.vcd。
+展开 tb_leaf.boot，观察 lbist_shift_cmd、lbist_capture_cmd、lane_edges、leaf_cases.leaf_se。
+C00 在 800～1050 ns 内先移位 5 次，再捕获 1 次。两侧最终签名均为 2C3964E7。
+C05 在 333262.5 ns 少一次 Y 捕获，Y 签名为 EF8E7045。原因码 7，系统不放行。
+负向测试显示 PASS 表示故障按预期被检出。波形空段是测试台暂停记录。
+若现场无法读取 VCD，可看 evidence/leaf_edges.csv、evidence/tb_leaf.log 和 check.py 输出。
+
+二、阅读四份评审文件
+
+pdf/ 和 txt/ 各有四份同内容文件。无 PDF 阅读器时可直接打开 UTF-8 文本，或运行
+
+    python3 -B check.py 1    # 需求规格说明书
+    python3 -B check.py 2    # 详细设计说明书
+    python3 -B check.py 3    # 与外包 DFT 接口规范
+    python3 -B check.py 4    # 仿真验证报告
+
+三、修改或复跑
+
+所有 RTL 与测试台均为 UTF-8 的 .v 文件。rtl/ 放可综合设计，sim/ 放测试台及模型。
+docs/TESTS.csv 按编号列出测试顶层、文件清单和先前结果。README.md 说明编译方法。
+若另有 iverilog 和 vvp，运行 python3 -B run.py 可重新编译并仿真，结果写入 reports/。
+仅能查看波形时无需运行 run.py。check.py 始终读取 evidence/ 中的归档记录。
+
+四、接入限制
+
+本版用于设计评审与模型联调。实际 CPU 扫描链、DFT 包装层、工艺时钟单元和签名仍需确认。
+不要把示例签名用于芯片，不要把 pulse_req_o 直接当作 cpu_clk。

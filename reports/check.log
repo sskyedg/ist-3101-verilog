@@ -1,0 +1,2973 @@
+
+-- Executing script file `sim/check.ys' --
+
+1. Executing Verilog-2005 frontend: rtl/lbist_engine.v
+Parsing Verilog input from `rtl/lbist_engine.v' to AST representation.
+Generating RTLIL representation for module `\lbist_engine'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: rtl/ist_lbist_top.v
+Parsing Verilog input from `rtl/ist_lbist_top.v' to AST representation.
+Generating RTLIL representation for module `\ist_lbist_top'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: rtl/ist_3101.v
+Parsing Verilog input from `rtl/ist_3101.v' to AST representation.
+Generating RTLIL representation for module `\ist_3101'.
+Successfully finished Verilog frontend.
+Parameter \PATTERNS = 8
+Parameter \SEED = 449753100
+Parameter \GOLD_X = 2143959379
+Parameter \GOLD_Y = 2143959379
+Parameter \GOLD_VALID = 1
+Parameter \WAIT_MAX = 10
+Parameter \SCAN_MAX = 71
+Parameter \LOCK_MAX = 2048
+
+4. Executing AST frontend in derive mode using pre-parsed AST for module `\ist_3101'.
+Parameter \PATTERNS = 8
+Parameter \SEED = 449753100
+Parameter \GOLD_X = 2143959379
+Parameter \GOLD_Y = 2143959379
+Parameter \GOLD_VALID = 1
+Parameter \WAIT_MAX = 10
+Parameter \SCAN_MAX = 71
+Parameter \LOCK_MAX = 2048
+Generating RTLIL representation for module `$paramod$bd00205d3680b5e6bed8e8e96b94bc485b54b972\ist_3101'.
+
+5. Executing HIERARCHY pass (managing design hierarchy).
+
+5.1. Analyzing design hierarchy..
+Top module:  \ist_3101
+Used module:     \ist_lbist_top
+Used module:         \lbist_engine
+Parameter \CHAINS = 2
+Parameter \DEPTH = 5
+Parameter \PATTERNS = 4
+Parameter \LEN_X = 64'0000000000000000000000000000010100000000000000000000000000000101
+Parameter \LEN_Y = 64'0000000000000000000000000000010100000000000000000000000000000101
+Parameter \SEED = 1
+
+5.2. Executing AST frontend in derive mode using pre-parsed AST for module `\lbist_engine'.
+Parameter \CHAINS = 2
+Parameter \DEPTH = 5
+Parameter \PATTERNS = 4
+Parameter \LEN_X = 64'0000000000000000000000000000010100000000000000000000000000000101
+Parameter \LEN_Y = 64'0000000000000000000000000000010100000000000000000000000000000101
+Parameter \SEED = 1
+Generating RTLIL representation for module `$paramod$25c6d427d5fb7444ce6a5f95e080b093569c51b9\lbist_engine'.
+Parameter \CHAINS = 2
+Parameter \DEPTH = 5
+Parameter \PATTERNS = 8
+Parameter \LEN_X = 64'0000000000000000000000000000010100000000000000000000000000000101
+Parameter \LEN_Y = 64'0000000000000000000000000000010100000000000000000000000000000101
+Parameter \SEED = 449753100
+Parameter \GOLD_X = 2143959379
+Parameter \GOLD_Y = 2143959379
+Parameter \GOLD_VALID = 1
+Parameter \WAIT_MAX = 10
+Parameter \SCAN_MAX = 71
+Parameter \LOCK_MAX = 2048
+Parameter \LOCK_N = 4
+Parameter \RESET_MAX = 256
+
+5.3. Executing AST frontend in derive mode using pre-parsed AST for module `\ist_lbist_top'.
+Parameter \CHAINS = 2
+Parameter \DEPTH = 5
+Parameter \PATTERNS = 8
+Parameter \LEN_X = 64'0000000000000000000000000000010100000000000000000000000000000101
+Parameter \LEN_Y = 64'0000000000000000000000000000010100000000000000000000000000000101
+Parameter \SEED = 449753100
+Parameter \GOLD_X = 2143959379
+Parameter \GOLD_Y = 2143959379
+Parameter \GOLD_VALID = 1
+Parameter \WAIT_MAX = 10
+Parameter \SCAN_MAX = 71
+Parameter \LOCK_MAX = 2048
+Parameter \LOCK_N = 4
+Parameter \RESET_MAX = 256
+Generating RTLIL representation for module `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+
+5.4. Analyzing design hierarchy..
+Top module:  \ist_3101
+Used module:     $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top
+Used module:         \lbist_engine
+Parameter \CHAINS = 2
+Parameter \DEPTH = 5
+Parameter \PATTERNS = 8
+Parameter \LEN_X = 64'0000000000000000000000000000010100000000000000000000000000000101
+Parameter \LEN_Y = 64'0000000000000000000000000000010100000000000000000000000000000101
+Parameter \SEED = 449753100
+
+5.5. Executing AST frontend in derive mode using pre-parsed AST for module `\lbist_engine'.
+Parameter \CHAINS = 2
+Parameter \DEPTH = 5
+Parameter \PATTERNS = 8
+Parameter \LEN_X = 64'0000000000000000000000000000010100000000000000000000000000000101
+Parameter \LEN_Y = 64'0000000000000000000000000000010100000000000000000000000000000101
+Parameter \SEED = 449753100
+Generating RTLIL representation for module `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+
+5.6. Analyzing design hierarchy..
+Top module:  \ist_3101
+Used module:     $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top
+Used module:         $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine
+
+5.7. Analyzing design hierarchy..
+Top module:  \ist_3101
+Used module:     $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top
+Used module:         $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine
+Removing unused module `$paramod$25c6d427d5fb7444ce6a5f95e080b093569c51b9\lbist_engine'.
+Removing unused module `\ist_lbist_top'.
+Removing unused module `\lbist_engine'.
+Removed 3 unused modules.
+
+6. Executing PROC pass (convert processes to netlists).
+
+6.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+6.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $rtl/ist_3101.v:98$proc$33127 in module ist_3101.
+Marked 1 switch rules as full_case in process $rtl/ist_3101.v:83$proc$33125 in module ist_3101.
+Marked 1 switch rules as full_case in process $rtl/ist_3101.v:75$proc$33122 in module ist_3101.
+Marked 1 switch rules as full_case in process $rtl/ist_3101.v:69$proc$33120 in module ist_3101.
+Marked 10 switch rules as full_case in process $rtl/ist_lbist_top.v:172$proc$66214 in module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.
+Marked 17 switch rules as full_case in process $rtl/ist_lbist_top.v:135$proc$66099 in module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.
+Marked 2 switch rules as full_case in process $rtl/ist_lbist_top.v:122$proc$66073 in module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.
+Marked 5 switch rules as full_case in process $rtl/lbist_engine.v:76$proc$99042 in module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Removed a total of 0 dead cases.
+
+6.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 3 redundant assignments.
+Promoted 3 assignments to connections.
+
+6.4. Executing PROC_INIT pass (extract init attributes).
+
+6.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \core_por_n in `\ist_3101.$rtl/ist_3101.v:98$proc$33127'.
+Found async reset \sync_n in `\ist_3101.$rtl/ist_3101.v:83$proc$33125'.
+Found async reset \sync_n in `\ist_3101.$rtl/ist_3101.v:75$proc$33122'.
+Found async reset \power_rst_n_valid in `\ist_3101.$rtl/ist_3101.v:69$proc$33120'.
+Found async reset \por_ni in `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:172$proc$66214'.
+Found async reset \por_ni in `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:122$proc$66073'.
+Found async reset \por_ni in `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.$rtl/lbist_engine.v:76$proc$99042'.
+
+6.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~51 debug messages>
+
+6.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\ist_3101.$rtl/ist_3101.v:98$proc$33127'.
+     1/1: $0\z_cleared[0:0]
+Creating decoders for process `\ist_3101.$rtl/ist_3101.v:83$proc$33125'.
+     1/2: $0\mon[5:0]
+     2/2: $0\meta[5:0]
+Creating decoders for process `\ist_3101.$rtl/ist_3101.v:75$proc$33122'.
+     1/1: $0\flush[8:0]
+Creating decoders for process `\ist_3101.$rtl/ist_3101.v:69$proc$33120'.
+     1/1: $0\release_sync[2:0]
+Creating decoders for process `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:172$proc$66214'.
+     1/18: $0\stable[31:0]
+     2/18: $0\age[31:0]
+     3/18: $0\lane_o[0:0]
+     4/18: $0\cause_o[3:0]
+     5/18: $0\first_state_o[3:0]
+     6/18: $0\state_o[3:0]
+     7/18: $0\sig_y_o[31:0]
+     8/18: $0\sig_x_o[31:0]
+     9/18: $0\pass_o[1:0]
+    10/18: $0\fail_o[0:0]
+    11/18: $0\run_o[0:0]
+    12/18: $0\rst_release_req_o[0:0]
+    13/18: $0\clk_req_o[0:0]
+    14/18: $0\ist_lbist_done_o[0:0]
+    15/18: $0\restore_req_o[0:0]
+    16/18: $0\test_req_o[1:0]
+    17/18: $0\restart_phase_o[2:0]
+    18/18: $0\done_o[1:0]
+Creating decoders for process `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:135$proc$66099'.
+     1/17: $17\fault[3:0]
+     2/17: $16\fault[3:0]
+     3/17: $15\fault[3:0]
+     4/17: $14\fault[3:0]
+     5/17: $13\fault[3:0]
+     6/17: $12\fault[3:0]
+     7/17: $11\fault[3:0]
+     8/17: $10\fault[3:0]
+     9/17: $9\fault[3:0]
+    10/17: $8\fault[3:0]
+    11/17: $7\fault[3:0]
+    12/17: $6\fault[3:0]
+    13/17: $5\fault[3:0]
+    14/17: $4\fault[3:0]
+    15/17: $3\fault[3:0]
+    16/17: $2\fault[3:0]
+    17/17: $1\fault[3:0]
+Creating decoders for process `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:122$proc$66073'.
+     1/2: $0\n_capture[31:0]
+     2/2: $0\n_shift[31:0]
+Creating decoders for process `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.$rtl/lbist_engine.v:76$proc$99042'.
+     1/11: $3\advance$func$rtl/lbist_engine.v:86$99036.q[31:0]$99051
+     2/11: $3\advance$func$rtl/lbist_engine.v:86$99036.$result[31:0]$99050
+     3/11: $2\advance$func$rtl/lbist_engine.v:86$99036.q[31:0]$99049
+     4/11: $2\advance$func$rtl/lbist_engine.v:86$99036.$result[31:0]$99048
+     5/11: $1\advance$func$rtl/lbist_engine.v:86$99036.q[31:0]$99047
+     6/11: $1\advance$func$rtl/lbist_engine.v:86$99036.$result[31:0]$99046
+     7/11: $0\prpg[31:0]
+     8/11: $0\phase[2:0]
+     9/11: $0\bit_o[31:0]
+    10/11: $0\pattern_o[31:0]
+    11/11: $0\sig_o[31:0]
+
+6.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.\fault' from process `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:135$proc$66099'.
+
+6.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\ist_3101.\z_cleared' using process `\ist_3101.$rtl/ist_3101.v:98$proc$33127'.
+  created $adff cell `$procdff$100108' with positive edge clock and positive level reset.
+Creating register for signal `\ist_3101.\meta' using process `\ist_3101.$rtl/ist_3101.v:83$proc$33125'.
+  created $adff cell `$procdff$100113' with positive edge clock and positive level reset.
+Creating register for signal `\ist_3101.\mon' using process `\ist_3101.$rtl/ist_3101.v:83$proc$33125'.
+  created $adff cell `$procdff$100118' with positive edge clock and positive level reset.
+Creating register for signal `\ist_3101.\flush' using process `\ist_3101.$rtl/ist_3101.v:75$proc$33122'.
+  created $adff cell `$procdff$100123' with positive edge clock and positive level reset.
+Creating register for signal `\ist_3101.\release_sync' using process `\ist_3101.$rtl/ist_3101.v:69$proc$33120'.
+  created $adff cell `$procdff$100128' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.\done_o' using process `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:172$proc$66214'.
+  created $adff cell `$procdff$100133' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.\restart_phase_o' using process `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:172$proc$66214'.
+  created $adff cell `$procdff$100138' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.\test_req_o' using process `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:172$proc$66214'.
+  created $adff cell `$procdff$100143' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.\restore_req_o' using process `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:172$proc$66214'.
+  created $adff cell `$procdff$100148' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.\ist_lbist_done_o' using process `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:172$proc$66214'.
+  created $adff cell `$procdff$100153' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.\clk_req_o' using process `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:172$proc$66214'.
+  created $adff cell `$procdff$100158' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.\rst_release_req_o' using process `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:172$proc$66214'.
+  created $adff cell `$procdff$100163' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.\run_o' using process `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:172$proc$66214'.
+  created $adff cell `$procdff$100168' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.\fail_o' using process `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:172$proc$66214'.
+  created $adff cell `$procdff$100173' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.\pass_o' using process `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:172$proc$66214'.
+  created $adff cell `$procdff$100178' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.\sig_x_o' using process `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:172$proc$66214'.
+  created $adff cell `$procdff$100183' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.\sig_y_o' using process `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:172$proc$66214'.
+  created $adff cell `$procdff$100188' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.\state_o' using process `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:172$proc$66214'.
+  created $adff cell `$procdff$100193' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.\first_state_o' using process `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:172$proc$66214'.
+  created $adff cell `$procdff$100198' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.\cause_o' using process `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:172$proc$66214'.
+  created $adff cell `$procdff$100203' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.\lane_o' using process `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:172$proc$66214'.
+  created $adff cell `$procdff$100208' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.\age' using process `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:172$proc$66214'.
+  created $adff cell `$procdff$100213' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.\stable' using process `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:172$proc$66214'.
+  created $adff cell `$procdff$100218' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.\n_shift' using process `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:122$proc$66073'.
+  created $adff cell `$procdff$100223' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.\n_capture' using process `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:122$proc$66073'.
+  created $adff cell `$procdff$100228' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.\sig_o' using process `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.$rtl/lbist_engine.v:76$proc$99042'.
+  created $adff cell `$procdff$100233' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.\pattern_o' using process `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.$rtl/lbist_engine.v:76$proc$99042'.
+  created $adff cell `$procdff$100238' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.\bit_o' using process `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.$rtl/lbist_engine.v:76$proc$99042'.
+  created $adff cell `$procdff$100243' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.\phase' using process `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.$rtl/lbist_engine.v:76$proc$99042'.
+  created $adff cell `$procdff$100248' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.\prpg' using process `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.$rtl/lbist_engine.v:76$proc$99042'.
+  created $adff cell `$procdff$100253' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.\advance$func$rtl/lbist_engine.v:86$99036.$result' using process `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.$rtl/lbist_engine.v:76$proc$99042'.
+  created $adff cell `$procdff$100258' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.\advance$func$rtl/lbist_engine.v:86$99036.q' using process `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.$rtl/lbist_engine.v:76$proc$99042'.
+  created $adff cell `$procdff$100263' with positive edge clock and positive level reset.
+
+6.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+6.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `\ist_3101.$rtl/ist_3101.v:98$proc$33127'.
+Removing empty process `ist_3101.$rtl/ist_3101.v:98$proc$33127'.
+Removing empty process `ist_3101.$rtl/ist_3101.v:83$proc$33125'.
+Found and cleaned up 1 empty switch in `\ist_3101.$rtl/ist_3101.v:75$proc$33122'.
+Removing empty process `ist_3101.$rtl/ist_3101.v:75$proc$33122'.
+Removing empty process `ist_3101.$rtl/ist_3101.v:69$proc$33120'.
+Found and cleaned up 22 empty switches in `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:172$proc$66214'.
+Removing empty process `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:172$proc$66214'.
+Found and cleaned up 17 empty switches in `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:135$proc$66099'.
+Removing empty process `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:135$proc$66099'.
+Found and cleaned up 4 empty switches in `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:122$proc$66073'.
+Removing empty process `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:122$proc$66073'.
+Found and cleaned up 6 empty switches in `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.$rtl/lbist_engine.v:76$proc$99042'.
+Removing empty process `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.$rtl/lbist_engine.v:76$proc$99042'.
+Cleaned up 51 empty switches.
+
+6.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_3101.
+<suppressed ~11 debug messages>
+Optimizing module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.
+<suppressed ~73 debug messages>
+Optimizing module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+<suppressed ~53 debug messages>
+
+7. Executing OPT pass (performing simple optimizations).
+
+7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_3101.
+Optimizing module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.
+Optimizing module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+
+7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_3101'.
+Computing hashes of 26 cells of `\ist_3101'.
+Finding duplicate cells in `\ist_3101'.
+Computing hashes of 23 cells of `\ist_3101'.
+Finding duplicate cells in `\ist_3101'.
+<suppressed ~9 debug messages>
+Finding identical cells in module `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Computing hashes of 584 cells of `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding duplicate cells in `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Computing hashes of 454 cells of `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding duplicate cells in `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+<suppressed ~390 debug messages>
+Finding identical cells in module `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Computing hashes of 126 cells of `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Finding duplicate cells in `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Computing hashes of 96 cells of `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Finding duplicate cells in `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Computing hashes of 91 cells of `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Finding duplicate cells in `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+<suppressed ~105 debug messages>
+Removed a total of 168 cells.
+
+7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ist_3101..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+      Replacing known input bits on port B of cell $procmux$99386: \fail_o -> 1'1
+      Replacing known input bits on port B of cell $procmux$99372: { \fail_o \fail_o \fail_o \fail_o \fail_o \fail_o \fail_o \fail_o \fail_o } -> 9'000000000
+      Replacing known input bits on port B of cell $procmux$99215: \lane_o -> 1'1
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $procmux$99728.
+    dead port 1/2 on $mux $procmux$99725.
+    dead port 1/2 on $mux $procmux$99722.
+    dead port 1/2 on $mux $procmux$99716.
+    dead port 1/2 on $mux $procmux$99713.
+    dead port 1/2 on $mux $procmux$99710.
+    dead port 1/2 on $mux $procmux$99707.
+    dead port 1/2 on $mux $procmux$99704.
+    dead port 1/2 on $mux $procmux$99701.
+    dead port 1/2 on $mux $procmux$99698.
+    dead port 1/2 on $mux $procmux$99695.
+    dead port 1/2 on $mux $procmux$99692.
+    dead port 1/2 on $mux $procmux$99689.
+    dead port 1/2 on $mux $procmux$99686.
+    dead port 2/2 on $mux $procmux$99683.
+    dead port 1/2 on $mux $procmux$99677.
+    dead port 1/2 on $mux $procmux$99674.
+    dead port 1/2 on $mux $procmux$99671.
+    dead port 1/2 on $mux $procmux$99668.
+    dead port 1/2 on $mux $procmux$99665.
+    dead port 1/2 on $mux $procmux$99662.
+    dead port 1/2 on $mux $procmux$99659.
+    dead port 1/2 on $mux $procmux$99656.
+    dead port 1/2 on $mux $procmux$99653.
+    dead port 1/2 on $mux $procmux$99650.
+    dead port 1/2 on $mux $procmux$99647.
+    dead port 2/2 on $mux $procmux$99644.
+    dead port 1/2 on $mux $procmux$99642.
+    dead port 1/2 on $mux $procmux$99635.
+    dead port 1/2 on $mux $procmux$99632.
+    dead port 1/2 on $mux $procmux$99629.
+    dead port 1/2 on $mux $procmux$99626.
+    dead port 1/2 on $mux $procmux$99623.
+    dead port 1/2 on $mux $procmux$99620.
+    dead port 1/2 on $mux $procmux$99617.
+    dead port 1/2 on $mux $procmux$99614.
+    dead port 1/2 on $mux $procmux$99611.
+    dead port 1/2 on $mux $procmux$99608.
+    dead port 1/2 on $mux $procmux$99605.
+    dead port 2/2 on $mux $procmux$99602.
+    dead port 1/2 on $mux $procmux$99600.
+    dead port 1/2 on $mux $procmux$99597.
+    dead port 1/2 on $mux $procmux$99590.
+    dead port 1/2 on $mux $procmux$99587.
+    dead port 1/2 on $mux $procmux$99584.
+    dead port 1/2 on $mux $procmux$99581.
+    dead port 1/2 on $mux $procmux$99578.
+    dead port 1/2 on $mux $procmux$99575.
+    dead port 1/2 on $mux $procmux$99572.
+    dead port 1/2 on $mux $procmux$99569.
+    dead port 1/2 on $mux $procmux$99566.
+    dead port 1/2 on $mux $procmux$99563.
+    dead port 1/2 on $mux $procmux$99560.
+    dead port 1/2 on $mux $procmux$99557.
+    dead port 1/2 on $mux $procmux$99983.
+    dead port 1/2 on $mux $procmux$99977.
+    dead port 1/2 on $mux $procmux$99974.
+    dead port 1/2 on $mux $procmux$99968.
+    dead port 1/2 on $mux $procmux$99965.
+    dead port 1/2 on $mux $procmux$99962.
+    dead port 1/2 on $mux $procmux$99956.
+    dead port 1/2 on $mux $procmux$99953.
+    dead port 1/2 on $mux $procmux$99950.
+    dead port 1/2 on $mux $procmux$99947.
+    dead port 1/2 on $mux $procmux$99941.
+    dead port 1/2 on $mux $procmux$99938.
+    dead port 1/2 on $mux $procmux$99935.
+    dead port 1/2 on $mux $procmux$99932.
+    dead port 1/2 on $mux $procmux$99929.
+    dead port 1/2 on $mux $procmux$99923.
+    dead port 1/2 on $mux $procmux$99920.
+    dead port 1/2 on $mux $procmux$99917.
+    dead port 1/2 on $mux $procmux$99914.
+    dead port 1/2 on $mux $procmux$99911.
+    dead port 1/2 on $mux $procmux$99908.
+    dead port 1/2 on $mux $procmux$99902.
+    dead port 1/2 on $mux $procmux$99899.
+    dead port 1/2 on $mux $procmux$99896.
+    dead port 1/2 on $mux $procmux$99893.
+    dead port 1/2 on $mux $procmux$99890.
+    dead port 1/2 on $mux $procmux$99887.
+    dead port 1/2 on $mux $procmux$99884.
+    dead port 1/2 on $mux $procmux$99878.
+    dead port 1/2 on $mux $procmux$99875.
+    dead port 1/2 on $mux $procmux$99872.
+    dead port 1/2 on $mux $procmux$99869.
+    dead port 1/2 on $mux $procmux$99866.
+    dead port 1/2 on $mux $procmux$99863.
+    dead port 1/2 on $mux $procmux$99860.
+    dead port 1/2 on $mux $procmux$99857.
+    dead port 1/2 on $mux $procmux$99851.
+    dead port 1/2 on $mux $procmux$99848.
+    dead port 1/2 on $mux $procmux$99845.
+    dead port 1/2 on $mux $procmux$99842.
+    dead port 1/2 on $mux $procmux$99839.
+    dead port 1/2 on $mux $procmux$99836.
+    dead port 1/2 on $mux $procmux$99833.
+    dead port 1/2 on $mux $procmux$99830.
+    dead port 1/2 on $mux $procmux$99827.
+    dead port 1/2 on $mux $procmux$99821.
+    dead port 1/2 on $mux $procmux$99818.
+    dead port 1/2 on $mux $procmux$99815.
+    dead port 1/2 on $mux $procmux$99812.
+    dead port 1/2 on $mux $procmux$99809.
+    dead port 1/2 on $mux $procmux$99806.
+    dead port 1/2 on $mux $procmux$99803.
+    dead port 1/2 on $mux $procmux$99800.
+    dead port 1/2 on $mux $procmux$99797.
+    dead port 1/2 on $mux $procmux$99794.
+    dead port 1/2 on $mux $procmux$99788.
+    dead port 1/2 on $mux $procmux$99785.
+    dead port 1/2 on $mux $procmux$99782.
+    dead port 1/2 on $mux $procmux$99779.
+    dead port 1/2 on $mux $procmux$99776.
+    dead port 1/2 on $mux $procmux$99773.
+    dead port 1/2 on $mux $procmux$99770.
+    dead port 1/2 on $mux $procmux$99767.
+    dead port 1/2 on $mux $procmux$99764.
+    dead port 1/2 on $mux $procmux$99761.
+    dead port 2/2 on $mux $procmux$99758.
+    dead port 1/2 on $mux $procmux$99752.
+    dead port 1/2 on $mux $procmux$99749.
+    dead port 1/2 on $mux $procmux$99746.
+    dead port 1/2 on $mux $procmux$99743.
+    dead port 1/2 on $mux $procmux$99740.
+    dead port 1/2 on $mux $procmux$99737.
+    dead port 1/2 on $mux $procmux$99734.
+    dead port 1/2 on $mux $procmux$99731.
+Running muxtree optimizer on module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $procmux$100007.
+    dead port 2/2 on $mux $procmux$100007.
+    dead port 1/2 on $mux $procmux$100026.
+    dead port 2/2 on $mux $procmux$100026.
+    dead port 1/2 on $mux $procmux$100023.
+    dead port 2/2 on $mux $procmux$100023.
+    dead port 1/2 on $mux $procmux$100020.
+    dead port 2/2 on $mux $procmux$100020.
+    dead port 1/2 on $mux $procmux$100017.
+    dead port 2/2 on $mux $procmux$100017.
+    dead port 1/2 on $mux $procmux$100010.
+    dead port 2/2 on $mux $procmux$100010.
+Removed 140 multiplexer ports.
+<suppressed ~347 debug messages>
+
+7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ist_3101.
+  Optimizing cells in module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.
+    New ctrl vector for $pmux cell $procmux$99389: { $auto$opt_reduce.cc:137:opt_pmux$100265 $procmux$99484_CMP }
+    New ctrl vector for $pmux cell $procmux$99372: $auto$opt_reduce.cc:137:opt_pmux$100267
+    New ctrl vector for $pmux cell $procmux$99245: $auto$opt_reduce.cc:137:opt_pmux$100269
+    New ctrl vector for $pmux cell $procmux$99228: $auto$opt_reduce.cc:137:opt_pmux$100271
+    New ctrl vector for $pmux cell $procmux$99482: { $auto$opt_reduce.cc:137:opt_pmux$100273 $procmux$99493_CMP $procmux$99544_CMP $procmux$99500_CMP }
+    New ctrl vector for $pmux cell $procmux$99408: { $auto$opt_reduce.cc:137:opt_pmux$100275 $procmux$99485_CMP }
+  Optimizing cells in module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.
+  Optimizing cells in module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+  Optimizing cells in module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Performed a total of 9 changes.
+
+7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_3101'.
+Computing hashes of 23 cells of `\ist_3101'.
+Finding duplicate cells in `\ist_3101'.
+Finding identical cells in module `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Computing hashes of 331 cells of `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding duplicate cells in `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Computing hashes of 327 cells of `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding duplicate cells in `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+<suppressed ~12 debug messages>
+Finding identical cells in module `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Computing hashes of 83 cells of `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Finding duplicate cells in `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Removed a total of 4 cells.
+
+7.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $procdff$100108 ($adff) from module ist_3101 (D = 1'1, Q = \z_cleared).
+Adding EN signal on $procdff$100123 ($adff) from module ist_3101 (D = { \flush [7:0] 1'1 }, Q = \flush).
+Adding EN signal on $procdff$100223 ($adff) from module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top (D = $procmux$100000_Y, Q = \n_shift).
+Adding EN signal on $procdff$100138 ($adff) from module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top (D = $procmux$99512_Y, Q = \restart_phase_o).
+Adding EN signal on $procdff$100228 ($adff) from module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top (D = $procmux$99993_Y, Q = \n_capture).
+Adding EN signal on $procdff$100213 ($adff) from module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top (D = $procmux$99172_Y, Q = \age).
+Adding EN signal on $procdff$100168 ($adff) from module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top (D = $procmux$99405_Y, Q = \run_o).
+Adding EN signal on $procdff$100143 ($adff) from module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top (D = $procmux$99505_Y, Q = \test_req_o).
+Adding EN signal on $procdff$100208 ($adff) from module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top (D = $procmux$99215_Y, Q = \lane_o).
+Adding EN signal on $procdff$100198 ($adff) from module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top (D = $procmux$99256_Y, Q = \first_state_o).
+Adding EN signal on $procdff$100148 ($adff) from module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top (D = 1'1, Q = \restore_req_o).
+Adding EN signal on $procdff$100193 ($adff) from module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top (D = $procmux$99302_Y, Q = \state_o).
+Adding EN signal on $procdff$100218 ($adff) from module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top (D = $procmux$99155_Y, Q = \stable).
+Adding EN signal on $procdff$100153 ($adff) from module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top (D = 1'1, Q = \ist_lbist_done_o).
+Adding EN signal on $procdff$100183 ($adff) from module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top (D = $procmux$99349_Y, Q = \sig_x_o).
+Adding EN signal on $procdff$100203 ($adff) from module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top (D = $procmux$99239_Y, Q = \cause_o).
+Adding EN signal on $procdff$100158 ($adff) from module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top (D = 1'1, Q = \clk_req_o).
+Adding EN signal on $procdff$100188 ($adff) from module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top (D = $procmux$99324_Y, Q = \sig_y_o).
+Adding EN signal on $procdff$100178 ($adff) from module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top (D = 1'1, Q = \pass_o [0]).
+Adding EN signal on $procdff$100178 ($adff) from module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top (D = 1'1, Q = \pass_o [1]).
+Adding EN signal on $procdff$100163 ($adff) from module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top (D = $procmux$99424_Y, Q = \rst_release_req_o).
+Adding EN signal on $procdff$100133 ($adff) from module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top (D = $procmux$99548_Y, Q = \done_o).
+Adding EN signal on $procdff$100253 ($adff) from module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine (D = $procmux$100033_Y, Q = \prpg).
+Adding EN signal on $procdff$100248 ($adff) from module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine (D = $procmux$100058_Y, Q = \phase).
+Adding EN signal on $procdff$100243 ($adff) from module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine (D = $procmux$100068_Y, Q = \bit_o).
+Adding EN signal on $procdff$100238 ($adff) from module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine (D = $procmux$100081_Y, Q = \pattern_o).
+Adding EN signal on $procdff$100233 ($adff) from module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine (D = $procmux$100096_Y, Q = \sig_o).
+Setting constant 0-bit at position 0 on $procdff$100258 ($adff) from module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Setting constant 0-bit at position 1 on $procdff$100258 ($adff) from module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Setting constant 0-bit at position 2 on $procdff$100258 ($adff) from module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Setting constant 0-bit at position 3 on $procdff$100258 ($adff) from module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Setting constant 0-bit at position 4 on $procdff$100258 ($adff) from module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Setting constant 0-bit at position 5 on $procdff$100258 ($adff) from module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Setting constant 0-bit at position 6 on $procdff$100258 ($adff) from module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Setting constant 0-bit at position 7 on $procdff$100258 ($adff) from module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Setting constant 0-bit at position 8 on $procdff$100258 ($adff) from module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Setting constant 0-bit at position 9 on $procdff$100258 ($adff) from module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Setting constant 0-bit at position 10 on $procdff$100258 ($adff) from module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Setting constant 0-bit at position 11 on $procdff$100258 ($adff) from module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Setting constant 0-bit at position 12 on $procdff$100258 ($adff) from module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Setting constant 0-bit at position 13 on $procdff$100258 ($adff) from module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Setting constant 0-bit at position 14 on $procdff$100258 ($adff) from module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Setting constant 0-bit at position 15 on $procdff$100258 ($adff) from module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Setting constant 0-bit at position 16 on $procdff$100258 ($adff) from module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Setting constant 0-bit at position 17 on $procdff$100258 ($adff) from module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Setting constant 0-bit at position 18 on $procdff$100258 ($adff) from module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Setting constant 0-bit at position 19 on $procdff$100258 ($adff) from module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Setting constant 0-bit at position 20 on $procdff$100258 ($adff) from module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Setting constant 0-bit at position 21 on $procdff$100258 ($adff) from module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Setting constant 0-bit at position 22 on $procdff$100258 ($adff) from module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Setting constant 0-bit at position 23 on $procdff$100258 ($adff) from module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Setting constant 0-bit at position 24 on $procdff$100258 ($adff) from module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Setting constant 0-bit at position 25 on $procdff$100258 ($adff) from module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Setting constant 0-bit at position 26 on $procdff$100258 ($adff) from module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Setting constant 0-bit at position 27 on $procdff$100258 ($adff) from module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Setting constant 0-bit at position 28 on $procdff$100258 ($adff) from module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Setting constant 0-bit at position 29 on $procdff$100258 ($adff) from module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Setting constant 0-bit at position 30 on $procdff$100258 ($adff) from module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Setting constant 0-bit at position 31 on $procdff$100258 ($adff) from module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+
+7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_3101..
+Finding unused cells or wires in module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top..
+Finding unused cells or wires in module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine..
+Removed 54 unused cells and 793 unused wires.
+<suppressed ~58 debug messages>
+
+7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_3101.
+Optimizing module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.
+<suppressed ~12 debug messages>
+Optimizing module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+<suppressed ~4 debug messages>
+
+7.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ist_3101..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~170 debug messages>
+
+7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ist_3101.
+  Optimizing cells in module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.
+  Optimizing cells in module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Performed a total of 0 changes.
+
+7.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_3101'.
+Computing hashes of 14 cells of `\ist_3101'.
+Finding duplicate cells in `\ist_3101'.
+Finding identical cells in module `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Computing hashes of 374 cells of `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding duplicate cells in `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Computing hashes of 340 cells of `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding duplicate cells in `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Computing hashes of 337 cells of `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding duplicate cells in `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+<suppressed ~111 debug messages>
+Finding identical cells in module `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Computing hashes of 97 cells of `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Finding duplicate cells in `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Computing hashes of 87 cells of `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Finding duplicate cells in `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Computing hashes of 86 cells of `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Finding duplicate cells in `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+<suppressed ~33 debug messages>
+Removed a total of 48 cells.
+
+7.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_3101..
+Finding unused cells or wires in module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top..
+Finding unused cells or wires in module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine..
+Removed 0 unused cells and 48 unused wires.
+<suppressed ~2 debug messages>
+
+7.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_3101.
+Optimizing module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.
+Optimizing module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+
+7.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+7.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ist_3101..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~172 debug messages>
+
+7.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ist_3101.
+  Optimizing cells in module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.
+  Optimizing cells in module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Performed a total of 0 changes.
+
+7.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_3101'.
+Computing hashes of 14 cells of `\ist_3101'.
+Finding duplicate cells in `\ist_3101'.
+Finding identical cells in module `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Computing hashes of 337 cells of `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding duplicate cells in `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding identical cells in module `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Computing hashes of 86 cells of `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Finding duplicate cells in `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Removed a total of 0 cells.
+
+7.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_3101..
+Finding unused cells or wires in module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top..
+Finding unused cells or wires in module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine..
+
+7.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_3101.
+Optimizing module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.
+Optimizing module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+
+7.23. Finished fast OPT passes. (There is nothing left to do.)
+
+8. Executing CHECK pass (checking for obvious problems).
+Checking module ist_3101...
+Checking module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top...
+Checking module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine...
+Found and reported 0 problems.
+
+9. Executing SYNTH pass.
+
+9.1. Executing HIERARCHY pass (managing design hierarchy).
+
+9.1.1. Analyzing design hierarchy..
+Top module:  \ist_3101
+Used module:     $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top
+Used module:         $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine
+
+9.1.2. Analyzing design hierarchy..
+Top module:  \ist_3101
+Used module:     $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top
+Used module:         $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine
+Removed 0 unused modules.
+
+9.2. Executing PROC pass (convert processes to netlists).
+
+9.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+9.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+9.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+9.2.4. Executing PROC_INIT pass (extract init attributes).
+
+9.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+9.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+9.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+9.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+9.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+9.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+9.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+9.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_3101.
+Optimizing module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.
+Optimizing module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+
+9.3. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_3101.
+Optimizing module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.
+Optimizing module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+
+9.4. Executing CHECK pass (checking for obvious problems).
+Checking module ist_3101...
+Checking module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top...
+Checking module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine...
+Found and reported 0 problems.
+
+9.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_3101..
+Finding unused cells or wires in module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top..
+Finding unused cells or wires in module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine..
+
+9.6. Executing OPT pass (performing simple optimizations).
+
+9.6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_3101.
+Optimizing module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.
+Optimizing module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+
+9.6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_3101'.
+Computing hashes of 14 cells of `\ist_3101'.
+Finding duplicate cells in `\ist_3101'.
+Finding identical cells in module `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Computing hashes of 337 cells of `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding duplicate cells in `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding identical cells in module `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Computing hashes of 86 cells of `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Finding duplicate cells in `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Removed a total of 0 cells.
+
+9.6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ist_3101..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~172 debug messages>
+
+9.6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ist_3101.
+  Optimizing cells in module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.
+  Optimizing cells in module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Performed a total of 0 changes.
+
+9.6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_3101'.
+Computing hashes of 14 cells of `\ist_3101'.
+Finding duplicate cells in `\ist_3101'.
+Finding identical cells in module `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Computing hashes of 337 cells of `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding duplicate cells in `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding identical cells in module `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Computing hashes of 86 cells of `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Finding duplicate cells in `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Removed a total of 0 cells.
+
+9.6.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+9.6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_3101..
+Finding unused cells or wires in module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top..
+Finding unused cells or wires in module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine..
+
+9.6.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_3101.
+Optimizing module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.
+Optimizing module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+
+9.6.9. Finished fast OPT passes. (There is nothing left to do.)
+
+9.7. Executing FSM pass (extract and optimize FSM).
+
+9.7.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+9.7.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+9.7.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+9.7.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_3101..
+Finding unused cells or wires in module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top..
+Finding unused cells or wires in module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine..
+
+9.7.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+9.7.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+9.7.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+9.7.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+9.8. Executing OPT pass (performing simple optimizations).
+
+9.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_3101.
+Optimizing module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.
+Optimizing module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+
+9.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_3101'.
+Computing hashes of 14 cells of `\ist_3101'.
+Finding duplicate cells in `\ist_3101'.
+Finding identical cells in module `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Computing hashes of 337 cells of `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding duplicate cells in `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding identical cells in module `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Computing hashes of 86 cells of `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Finding duplicate cells in `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Removed a total of 0 cells.
+
+9.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ist_3101..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~172 debug messages>
+
+9.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ist_3101.
+  Optimizing cells in module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.
+  Optimizing cells in module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Performed a total of 0 changes.
+
+9.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_3101'.
+Computing hashes of 14 cells of `\ist_3101'.
+Finding duplicate cells in `\ist_3101'.
+Finding identical cells in module `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Computing hashes of 337 cells of `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding duplicate cells in `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding identical cells in module `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Computing hashes of 86 cells of `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Finding duplicate cells in `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Removed a total of 0 cells.
+
+9.8.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+9.8.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_3101..
+Finding unused cells or wires in module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top..
+Finding unused cells or wires in module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine..
+
+9.8.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_3101.
+Optimizing module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.
+Optimizing module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+
+9.8.9. Finished fast OPT passes. (There is nothing left to do.)
+
+9.9. Executing WREDUCE pass (reducing word size of cells).
+Removed top 23 bits (of 32) from mux cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:100$ternary$66052 ($mux).
+Removed top 20 bits (of 32) from mux cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:99$ternary$66053 ($mux).
+Removed top 20 bits (of 32) from mux cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:99$ternary$66054 ($mux).
+Removed top 25 bits (of 32) from port B of cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:131$eq$66086 ($eq).
+Removed top 26 bits (of 32) from port B of cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:131$eq$66087 ($eq).
+Removed top 28 bits (of 32) from port B of cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:131$eq$66089 ($eq).
+Removed top 29 bits (of 32) from port B of cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:132$eq$66091 ($eq).
+Removed top 2 bits (of 4) from port B of cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:140$le$66109 ($le).
+Removed top 1 bits (of 2) from port B of cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:140$ne$66110 ($ne).
+Removed top 2 bits (of 4) from port B of cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:141$ne$66114 ($ne).
+Removed top 1 bits (of 4) from port B of cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:146$ge$66138 ($ge).
+Removed top 30 bits (of 32) from mux cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:147$ternary$66145 ($mux).
+Removed top 30 bits (of 32) from port B of cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:147$ne$66146 ($ne).
+Removed top 20 bits (of 32) from port A of cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:148$sub$66149 ($sub).
+Removed top 19 bits (of 32) from port Y of cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:148$sub$66149 ($sub).
+Removed top 1 bits (of 3) from port B of cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:152$ge$66160 ($ge).
+Removed top 1 bits (of 4) from port B of cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:154$lt$66166 ($lt).
+Removed top 1 bits (of 4) from port B of cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:157$ge$66178 ($ge).
+Removed top 1 bits (of 4) from port B of cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:158$ge$66183 ($ge).
+Removed top 1 bits (of 4) from port B of cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:161$ge$66196 ($ge).
+Removed top 1 bits (of 32) from port B of cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:167$ne$66210 ($ne).
+Removed top 3 bits (of 4) from mux cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:167$ternary$66212 ($mux).
+Removed top 1 bits (of 4) from port B of cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:184$eq$66217 ($eq).
+Removed top 1 bits (of 4) from port B of cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:184$eq$66218 ($eq).
+Removed top 1 bits (of 32) from port B of cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:196$eq$66224 ($eq).
+Removed top 30 bits (of 32) from port B of cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:220$eq$66233 ($eq).
+Removed top 1 bits (of 4) from mux cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$procmux$99284 ($mux).
+Removed top 1 bits (of 4) from port B of cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$procmux$99484_CMP0 ($eq).
+Removed top 1 bits (of 4) from port B of cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$procmux$99485_CMP0 ($eq).
+Removed top 1 bits (of 4) from port B of cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$procmux$99487_CMP0 ($eq).
+Removed top 2 bits (of 4) from port B of cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$procmux$99493_CMP0 ($eq).
+Removed top 3 bits (of 4) from port B of cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$procmux$99497_CMP0 ($eq).
+Removed top 1 bits (of 3) from port B of cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$procmux$99516_CMP0 ($eq).
+Removed top 1 bits (of 3) from port B of cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$procmux$99519_CMP0 ($eq).
+Removed top 2 bits (of 3) from port B of cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$procmux$99522_CMP0 ($eq).
+Removed top 1 bits (of 4) from port B of cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$procmux$99527_CMP0 ($eq).
+Removed top 2 bits (of 4) from port B of cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$procmux$99544_CMP0 ($eq).
+Removed top 1 bits (of 4) from mux cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$procmux$99554 ($mux).
+Removed top 1 bits (of 4) from mux cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$procmux$99594 ($mux).
+Removed top 1 bits (of 4) from mux cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$procmux$99756 ($mux).
+Removed top 1 bits (of 2) from port B of cell $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$auto$simple.cc:214:make_patterns_logic$100433 ($ne).
+Removed top 1 bits (of 4) from wire $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$17\fault[3:0].
+Removed top 3 bits (of 4) from wire $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:167$ternary$66212_Y.
+Removed top 1 bits (of 4) from wire $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$16\fault[3:0].
+Removed top 1 bits (of 4) from wire $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$12\fault[3:0].
+Removed top 30 bits (of 32) from wire $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:147$ternary$66145_Y.
+Removed top 20 bits (of 32) from wire $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:99$ternary$66053_Y.
+Removed top 23 bits (of 32) from wire $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$rtl/ist_lbist_top.v:100$ternary$66052_Y.
+Removed top 1 bits (of 4) from wire $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.$procmux$99284_Y.
+Removed top 20 bits (of 32) from wire $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.limit.
+Removed top 5 bits (of 32) from port B of cell $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.$rtl/lbist_engine.v:38$xor$99053 ($xor).
+Removed top 30 bits (of 32) from port B of cell $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.$rtl/lbist_engine.v:88$xor$99057 ($xor).
+Removed top 29 bits (of 32) from port B of cell $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.$rtl/lbist_engine.v:89$eq$99058 ($eq).
+Removed top 2 bits (of 3) from mux cell $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.$rtl/lbist_engine.v:91$ternary$99060 ($mux).
+Removed top 29 bits (of 32) from port B of cell $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.$rtl/lbist_engine.v:98$eq$99062 ($eq).
+Removed top 29 bits (of 32) from port B of cell $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.$rtl/lbist_engine.v:69$lt$99135 ($lt).
+Removed top 1 bits (of 3) from mux cell $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.$procmux$100044 ($mux).
+Removed top 1 bits (of 3) from port B of cell $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.$procmux$100048_CMP0 ($eq).
+Removed top 2 bits (of 3) from port B of cell $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.$procmux$100069_CMP0 ($eq).
+Removed top 1 bits (of 3) from port B of cell $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.$procmux$100069_CMP1 ($eq).
+Removed top 2 bits (of 3) from wire $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.$rtl/lbist_engine.v:91$ternary$99060_Y.
+Removed top 1 bits (of 3) from wire $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.$procmux$100044_Y.
+
+9.10. Executing PEEPOPT pass (run peephole optimizers).
+
+9.11. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_3101..
+Finding unused cells or wires in module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top..
+Finding unused cells or wires in module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine..
+Removed 0 unused cells and 11 unused wires.
+<suppressed ~2 debug messages>
+
+9.12. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module ist_3101:
+  created 0 $alu and 0 $macc cells.
+Extracting $alu and $macc cells in module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top:
+  creating $macc model for $rtl/ist_lbist_top.v:222$add$66234 ($add).
+  creating $macc model for $rtl/ist_lbist_top.v:189$add$66222 ($add).
+  creating $macc model for $rtl/ist_lbist_top.v:148$sub$66149 ($sub).
+  creating $macc model for $rtl/ist_lbist_top.v:127$add$66085 ($add).
+  creating $macc model for $rtl/ist_lbist_top.v:126$add$66083 ($add).
+  creating $alu model for $macc $rtl/ist_lbist_top.v:126$add$66083.
+  creating $alu model for $macc $rtl/ist_lbist_top.v:127$add$66085.
+  creating $alu model for $macc $rtl/ist_lbist_top.v:148$sub$66149.
+  creating $alu model for $macc $rtl/ist_lbist_top.v:189$add$66222.
+  creating $alu model for $macc $rtl/ist_lbist_top.v:222$add$66234.
+  creating $alu model for $rtl/ist_lbist_top.v:161$ge$66196 ($ge): new $alu
+  creating $alu model for $rtl/ist_lbist_top.v:158$ge$66183 ($ge): new $alu
+  creating $alu model for $rtl/ist_lbist_top.v:157$ge$66178 ($ge): new $alu
+  creating $alu model for $rtl/ist_lbist_top.v:154$lt$66166 ($lt): merged with $rtl/ist_lbist_top.v:161$ge$66196.
+  creating $alu model for $rtl/ist_lbist_top.v:153$gt$66164 ($gt): new $alu
+  creating $alu model for $rtl/ist_lbist_top.v:152$ge$66160 ($ge): new $alu
+  creating $alu model for $rtl/ist_lbist_top.v:148$ge$66150 ($ge): new $alu
+  creating $alu model for $rtl/ist_lbist_top.v:146$ge$66138 ($ge): new $alu
+  creating $alu model for $rtl/ist_lbist_top.v:140$le$66109 ($le): new $alu
+  creating $alu model for $rtl/ist_lbist_top.v:139$gt$66104 ($gt): new $alu
+  creating $alu model for $procmux$99527_CMP0 ($eq): merged with $rtl/ist_lbist_top.v:161$ge$66196.
+  creating $alu model for $procmux$99519_CMP0 ($eq): merged with $rtl/ist_lbist_top.v:152$ge$66160.
+  creating $alu model for $procmux$99513_CMP0 ($eq): merged with $rtl/ist_lbist_top.v:153$gt$66164.
+  creating $alu model for $procmux$99493_CMP0 ($eq): merged with $rtl/ist_lbist_top.v:140$le$66109.
+  creating $alu model for $procmux$99487_CMP0 ($eq): merged with $rtl/ist_lbist_top.v:146$ge$66138.
+  creating $alu model for $procmux$99485_CMP0 ($eq): merged with $rtl/ist_lbist_top.v:157$ge$66178.
+  creating $alu model for $procmux$99484_CMP0 ($eq): merged with $rtl/ist_lbist_top.v:158$ge$66183.
+  creating $alu model for $procmux$99483_CMP0 ($eq): merged with $rtl/ist_lbist_top.v:139$gt$66104.
+  creating $alu model for $rtl/ist_lbist_top.v:189$ne$66221 ($ne): merged with $rtl/ist_lbist_top.v:139$gt$66104.
+  creating $alu model for $rtl/ist_lbist_top.v:155$ne$66171 ($ne): merged with $rtl/ist_lbist_top.v:153$gt$66164.
+  creating $alu model for $rtl/ist_lbist_top.v:141$ne$66114 ($ne): merged with $rtl/ist_lbist_top.v:140$le$66109.
+  creating $alu cell for $rtl/ist_lbist_top.v:139$gt$66104, $procmux$99483_CMP0, $rtl/ist_lbist_top.v:189$ne$66221: $auto$alumacc.cc:578:replace_alu$100538
+  creating $alu cell for $rtl/ist_lbist_top.v:140$le$66109, $procmux$99493_CMP0, $rtl/ist_lbist_top.v:141$ne$66114: $auto$alumacc.cc:578:replace_alu$100551
+  creating $alu cell for $rtl/ist_lbist_top.v:146$ge$66138, $procmux$99487_CMP0: $auto$alumacc.cc:578:replace_alu$100562
+  creating $alu cell for $rtl/ist_lbist_top.v:148$ge$66150: $auto$alumacc.cc:578:replace_alu$100575
+  creating $alu cell for $rtl/ist_lbist_top.v:152$ge$66160, $procmux$99519_CMP0: $auto$alumacc.cc:578:replace_alu$100588
+  creating $alu cell for $rtl/ist_lbist_top.v:153$gt$66164, $procmux$99513_CMP0, $rtl/ist_lbist_top.v:155$ne$66171: $auto$alumacc.cc:578:replace_alu$100601
+  creating $alu cell for $rtl/ist_lbist_top.v:157$ge$66178, $procmux$99485_CMP0: $auto$alumacc.cc:578:replace_alu$100614
+  creating $alu cell for $rtl/ist_lbist_top.v:158$ge$66183, $procmux$99484_CMP0: $auto$alumacc.cc:578:replace_alu$100627
+  creating $alu cell for $rtl/ist_lbist_top.v:161$ge$66196, $rtl/ist_lbist_top.v:154$lt$66166, $procmux$99527_CMP0: $auto$alumacc.cc:578:replace_alu$100640
+  creating $alu cell for $rtl/ist_lbist_top.v:222$add$66234: $auto$alumacc.cc:578:replace_alu$100653
+  creating $alu cell for $rtl/ist_lbist_top.v:189$add$66222: $auto$alumacc.cc:578:replace_alu$100656
+  creating $alu cell for $rtl/ist_lbist_top.v:148$sub$66149: $auto$alumacc.cc:578:replace_alu$100659
+  creating $alu cell for $rtl/ist_lbist_top.v:127$add$66085: $auto$alumacc.cc:578:replace_alu$100662
+  creating $alu cell for $rtl/ist_lbist_top.v:126$add$66083: $auto$alumacc.cc:578:replace_alu$100665
+  created 14 $alu and 0 $macc cells.
+Extracting $alu and $macc cells in module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine:
+  creating $macc model for $rtl/lbist_engine.v:99$add$99063 ($add).
+  creating $macc model for $rtl/lbist_engine.v:92$add$99061 ($add).
+  creating $alu model for $macc $rtl/lbist_engine.v:92$add$99061.
+  creating $alu model for $macc $rtl/lbist_engine.v:99$add$99063.
+  creating $alu model for $rtl/lbist_engine.v:69$lt$99135 ($lt): new $alu
+  creating $alu cell for $rtl/lbist_engine.v:69$lt$99135: $auto$alumacc.cc:578:replace_alu$100669
+  creating $alu cell for $rtl/lbist_engine.v:99$add$99063: $auto$alumacc.cc:578:replace_alu$100674
+  creating $alu cell for $rtl/lbist_engine.v:92$add$99061: $auto$alumacc.cc:578:replace_alu$100677
+  created 3 $alu and 0 $macc cells.
+
+9.13. Executing SHARE pass (SAT-based resource sharing).
+
+9.14. Executing OPT pass (performing simple optimizations).
+
+9.14.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_3101.
+Optimizing module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.
+<suppressed ~1 debug messages>
+Optimizing module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+<suppressed ~2 debug messages>
+
+9.14.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_3101'.
+Computing hashes of 14 cells of `\ist_3101'.
+Finding duplicate cells in `\ist_3101'.
+Finding identical cells in module `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Computing hashes of 369 cells of `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding duplicate cells in `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Computing hashes of 368 cells of `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding duplicate cells in `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+<suppressed ~3 debug messages>
+Finding identical cells in module `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Computing hashes of 87 cells of `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Finding duplicate cells in `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Removed a total of 1 cells.
+
+9.14.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ist_3101..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~172 debug messages>
+
+9.14.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ist_3101.
+  Optimizing cells in module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.
+    New input vector for $reduce_and cell $auto$simple.cc:231:make_patterns_logic$100426: { $auto$rtlil.cc:3197:Not$100299 $auto$rtlil.cc:3197:Not$100297 $procmux$99150_CMP \lock_ready $auto$alumacc.cc:594:replace_alu$100641 $auto$alumacc.cc:594:replace_alu$100602 }
+    New input vector for $reduce_and cell $auto$simple.cc:231:make_patterns_logic$100301: { $auto$rtlil.cc:3197:Not$100299 $auto$rtlil.cc:3197:Not$100297 $auto$simple.cc:213:make_patterns_logic$100294 $auto$simple.cc:213:make_patterns_logic$100292 $auto$simple.cc:213:make_patterns_logic$100290 $auto$simple.cc:213:make_patterns_logic$100288 $auto$simple.cc:213:make_patterns_logic$100286 $auto$alumacc.cc:594:replace_alu$100641 }
+    New input vector for $reduce_and cell $auto$simple.cc:231:make_patterns_logic$100401: { $auto$rtlil.cc:3197:Not$100299 $auto$rtlil.cc:3197:Not$100297 $procmux$99158_CMP $auto$alumacc.cc:594:replace_alu$100563 }
+    New input vector for $reduce_and cell $auto$simple.cc:231:make_patterns_logic$100342: { $auto$rtlil.cc:3197:Not$100299 $auto$rtlil.cc:3197:Not$100297 $procmux$99191_CMP $auto$alumacc.cc:594:replace_alu$100552 }
+    New input vector for $reduce_and cell $auto$simple.cc:231:make_patterns_logic$100356: { $auto$rtlil.cc:3197:Not$100299 $auto$rtlil.cc:3197:Not$100297 $procmux$99191_CMP \lane_o $auto$alumacc.cc:594:replace_alu$100552 }
+  Optimizing cells in module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.
+  Optimizing cells in module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Performed a total of 5 changes.
+
+9.14.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_3101'.
+Computing hashes of 14 cells of `\ist_3101'.
+Finding duplicate cells in `\ist_3101'.
+Finding identical cells in module `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Computing hashes of 368 cells of `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding duplicate cells in `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding identical cells in module `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Computing hashes of 87 cells of `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Finding duplicate cells in `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Removed a total of 0 cells.
+
+9.14.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+9.14.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_3101..
+Finding unused cells or wires in module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top..
+Finding unused cells or wires in module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine..
+Removed 1 unused cells and 25 unused wires.
+<suppressed ~5 debug messages>
+
+9.14.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_3101.
+Optimizing module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.
+Optimizing module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+
+9.14.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+9.14.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ist_3101..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~172 debug messages>
+
+9.14.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ist_3101.
+  Optimizing cells in module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.
+  Optimizing cells in module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Performed a total of 0 changes.
+
+9.14.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_3101'.
+Computing hashes of 14 cells of `\ist_3101'.
+Finding duplicate cells in `\ist_3101'.
+Finding identical cells in module `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Computing hashes of 368 cells of `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding duplicate cells in `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding identical cells in module `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Computing hashes of 86 cells of `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Finding duplicate cells in `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Removed a total of 0 cells.
+
+9.14.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+9.14.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_3101..
+Finding unused cells or wires in module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top..
+Finding unused cells or wires in module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine..
+
+9.14.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_3101.
+Optimizing module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.
+Optimizing module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+
+9.14.16. Finished fast OPT passes. (There is nothing left to do.)
+
+9.15. Executing MEMORY pass.
+
+9.15.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+9.15.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+9.15.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+9.15.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+9.15.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+9.15.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_3101..
+Finding unused cells or wires in module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top..
+Finding unused cells or wires in module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine..
+
+9.15.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+9.15.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+9.15.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_3101..
+Finding unused cells or wires in module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top..
+Finding unused cells or wires in module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine..
+
+9.15.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+9.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_3101..
+Finding unused cells or wires in module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top..
+Finding unused cells or wires in module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine..
+
+9.17. Executing OPT pass (performing simple optimizations).
+
+9.17.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_3101.
+Optimizing module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.
+<suppressed ~60 debug messages>
+Optimizing module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+<suppressed ~17 debug messages>
+
+9.17.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_3101'.
+Computing hashes of 14 cells of `\ist_3101'.
+Finding duplicate cells in `\ist_3101'.
+Finding identical cells in module `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Computing hashes of 332 cells of `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding duplicate cells in `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Computing hashes of 328 cells of `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding duplicate cells in `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+<suppressed ~12 debug messages>
+Finding identical cells in module `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Computing hashes of 80 cells of `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Finding duplicate cells in `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Removed a total of 4 cells.
+
+9.17.3. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $procdff$100173 ($adff) from module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top (D = 1'1, Q = \fail_o).
+Adding EN signal on $auto$ff.cc:337:slice$100459 ($adffe) from module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top (D = 1'1, Q = \done_o [0]).
+Adding EN signal on $auto$ff.cc:337:slice$100459 ($adffe) from module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top (D = 1'1, Q = \done_o [1]).
+
+9.17.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_3101..
+Finding unused cells or wires in module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top..
+Finding unused cells or wires in module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine..
+Removed 2 unused cells and 66 unused wires.
+<suppressed ~4 debug messages>
+
+9.17.5. Rerunning OPT passes. (Removed registers in this run.)
+
+9.17.6. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_3101.
+Optimizing module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.
+Optimizing module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+
+9.17.7. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_3101'.
+Computing hashes of 14 cells of `\ist_3101'.
+Finding duplicate cells in `\ist_3101'.
+Finding identical cells in module `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Computing hashes of 329 cells of `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding duplicate cells in `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding identical cells in module `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Computing hashes of 80 cells of `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Finding duplicate cells in `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Removed a total of 0 cells.
+
+9.17.8. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $auto$ff.cc:337:slice$100402 ($adffe) from module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top (D = \sig, Q = \sig_x_o).
+Adding EN signal on $auto$ff.cc:337:slice$100427 ($adffe) from module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top (D = \sig, Q = \sig_y_o).
+
+9.17.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_3101..
+Finding unused cells or wires in module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top..
+Finding unused cells or wires in module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine..
+Removed 2 unused cells and 2 unused wires.
+<suppressed ~3 debug messages>
+
+9.17.10. Rerunning OPT passes. (Removed registers in this run.)
+
+9.17.11. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_3101.
+Optimizing module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.
+Optimizing module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+
+9.17.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_3101'.
+Computing hashes of 14 cells of `\ist_3101'.
+Finding duplicate cells in `\ist_3101'.
+Finding identical cells in module `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Computing hashes of 330 cells of `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding duplicate cells in `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding identical cells in module `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Computing hashes of 80 cells of `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Finding duplicate cells in `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Removed a total of 0 cells.
+
+9.17.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+9.17.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_3101..
+Finding unused cells or wires in module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top..
+Finding unused cells or wires in module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine..
+
+9.17.15. Finished fast OPT passes.
+
+9.18. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+9.19. Executing OPT pass (performing simple optimizations).
+
+9.19.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_3101.
+Optimizing module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.
+Optimizing module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+
+9.19.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_3101'.
+Computing hashes of 14 cells of `\ist_3101'.
+Finding duplicate cells in `\ist_3101'.
+Finding identical cells in module `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Computing hashes of 330 cells of `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding duplicate cells in `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding identical cells in module `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Computing hashes of 80 cells of `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Finding duplicate cells in `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Removed a total of 0 cells.
+
+9.19.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ist_3101..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~100 debug messages>
+
+9.19.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ist_3101.
+  Optimizing cells in module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.
+    New input vector for $reduce_and cell $auto$simple.cc:231:make_patterns_logic$100710: { $auto$simple.cc:213:make_patterns_logic$100407 $auto$simple.cc:213:make_patterns_logic$100405 $auto$simple.cc:213:make_patterns_logic$100403 $auto$rtlil.cc:3197:Not$100299 \side [1] }
+    New input vector for $reduce_and cell $auto$simple.cc:231:make_patterns_logic$100718: { $auto$simple.cc:213:make_patterns_logic$100407 $auto$simple.cc:213:make_patterns_logic$100405 $auto$simple.cc:213:make_patterns_logic$100403 $auto$rtlil.cc:3197:Not$100299 \lane_o }
+    New input vector for $reduce_and cell $auto$simple.cc:231:make_patterns_logic$100715: { $auto$simple.cc:213:make_patterns_logic$100407 $auto$simple.cc:213:make_patterns_logic$100405 $auto$simple.cc:213:make_patterns_logic$100403 $auto$rtlil.cc:3197:Not$100299 $auto$rtlil.cc:3197:Not$100713 }
+    New input vector for $reduce_and cell $auto$simple.cc:231:make_patterns_logic$100707: { $auto$simple.cc:213:make_patterns_logic$100407 $auto$simple.cc:213:make_patterns_logic$100405 $auto$simple.cc:213:make_patterns_logic$100403 $auto$rtlil.cc:3197:Not$100299 \side [0] }
+    Consolidated identical input bits for $mux cell $procmux$99594:
+      Old ports: A=3'000, B={ 2'11 \lane_o }, Y=$16\fault[3:0]
+      New ports: A=2'00, B={ 1'1 \lane_o }, Y=$16\fault[3:0] [1:0]
+      New connections: $16\fault[3:0] [2] = $16\fault[3:0] [1]
+    Consolidated identical input bits for $mux cell $procmux$99554:
+      Old ports: A=3'000, B=3'100, Y=$17\fault[3:0]
+      New ports: A=1'0, B=1'1, Y=$17\fault[3:0] [2]
+      New connections: $17\fault[3:0] [1:0] = 2'00
+    Consolidated identical input bits for $mux cell $procmux$99284:
+      Old ports: A=3'001, B=3'100, Y=$auto$wreduce.cc:514:run$100525 [2:0]
+      New ports: A=2'01, B=2'10, Y={ $auto$wreduce.cc:514:run$100525 [2] $auto$wreduce.cc:514:run$100525 [0] }
+      New connections: $auto$wreduce.cc:514:run$100525 [1] = 1'0
+    New ctrl vector for $pmux cell $procmux$99262: { $auto$opt_reduce.cc:137:opt_pmux$100720 $auto$rtlil.cc:3200:ReduceAnd$100620 $auto$rtlil.cc:3200:ReduceAnd$100646 $auto$rtlil.cc:3200:ReduceAnd$100568 $auto$rtlil.cc:3200:ReduceAnd$100557 $procmux$99195_CMP $procmux$99198_CMP $procmux$99201_CMP }
+    New ctrl vector for $pmux cell $procmux$99482: { $procmux$99201_CMP $auto$rtlil.cc:3200:ReduceAnd$100557 }
+    Consolidated identical input bits for $mux cell $rtl/ist_lbist_top.v:142$ternary$66120:
+      Old ports: A=2'01, B=2'11, Y=$rtl/ist_lbist_top.v:142$ternary$66120_Y
+      New ports: A=1'0, B=1'1, Y=$rtl/ist_lbist_top.v:142$ternary$66120_Y [1]
+      New connections: $rtl/ist_lbist_top.v:142$ternary$66120_Y [0] = 1'1
+    Consolidated identical input bits for $mux cell $procmux$99756:
+      Old ports: A=3'000, B=3'100, Y=$12\fault[3:0]
+      New ports: A=1'0, B=1'1, Y=$12\fault[3:0] [2]
+      New connections: $12\fault[3:0] [1:0] = 2'00
+    Consolidated identical input bits for $mux cell $rtl/ist_lbist_top.v:99$ternary$66053:
+      Old ports: A={ 3'000 $auto$wreduce.cc:514:run$100524 [8:0] }, B=12'100000000000, Y=$auto$wreduce.cc:514:run$100523 [11:0]
+      New ports: A={ 1'0 $auto$wreduce.cc:514:run$100524 [8:0] }, B=10'1000000000, Y={ $auto$wreduce.cc:514:run$100523 [11] $auto$wreduce.cc:514:run$100523 [8:0] }
+      New connections: $auto$wreduce.cc:514:run$100523 [10:9] = 2'00
+    Consolidated identical input bits for $mux cell $rtl/ist_lbist_top.v:100$ternary$66052:
+      Old ports: A=9'000001010, B=9'100000000, Y=$auto$wreduce.cc:514:run$100524 [8:0]
+      New ports: A=2'01, B=2'10, Y={ $auto$wreduce.cc:514:run$100524 [8] $auto$wreduce.cc:514:run$100524 [1] }
+      New connections: { $auto$wreduce.cc:514:run$100524 [7:2] $auto$wreduce.cc:514:run$100524 [0] } = { 4'0000 $auto$wreduce.cc:514:run$100524 [1] 2'00 }
+  Optimizing cells in module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.
+    Consolidated identical input bits for $mux cell $rtl/ist_lbist_top.v:99$ternary$66054:
+      Old ports: A=$auto$wreduce.cc:514:run$100523 [11:0], B=12'000001000111, Y=\limit
+      New ports: A={ $auto$wreduce.cc:514:run$100523 [11] $auto$wreduce.cc:514:run$100523 [8:0] }, B=10'0001000111, Y={ \limit [11] \limit [8:0] }
+      New connections: \limit [10:9] = 2'00
+    Consolidated identical input bits for $mux cell $rtl/ist_lbist_top.v:99$ternary$66053:
+      Old ports: A={ 1'0 $auto$wreduce.cc:514:run$100524 [8:0] }, B=10'1000000000, Y={ $auto$wreduce.cc:514:run$100523 [11] $auto$wreduce.cc:514:run$100523 [8:0] }
+      New ports: A={ 1'0 $auto$wreduce.cc:514:run$100524 [8] $auto$wreduce.cc:514:run$100524 [1] }, B=3'100, Y={ $auto$wreduce.cc:514:run$100523 [11] $auto$wreduce.cc:514:run$100523 [8] $auto$wreduce.cc:514:run$100523 [1] }
+      New connections: { $auto$wreduce.cc:514:run$100523 [7:2] $auto$wreduce.cc:514:run$100523 [0] } = { 4'0000 $auto$wreduce.cc:514:run$100523 [1] 2'00 }
+  Optimizing cells in module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.
+    Consolidated identical input bits for $mux cell $rtl/ist_lbist_top.v:99$ternary$66054:
+      Old ports: A={ $auto$wreduce.cc:514:run$100523 [11] $auto$wreduce.cc:514:run$100523 [8:0] }, B=10'0001000111, Y={ \limit [11] \limit [8:0] }
+      New ports: A={ $auto$wreduce.cc:514:run$100523 [11] $auto$wreduce.cc:514:run$100523 [8] $auto$wreduce.cc:514:run$100523 [1] $auto$wreduce.cc:514:run$100523 [1] 1'0 }, B=5'00011, Y={ \limit [11] \limit [8] \limit [3] \limit [1:0] }
+      New connections: { \limit [7:4] \limit [2] } = { 1'0 \limit [0] 2'00 \limit [0] }
+  Optimizing cells in module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.
+  Optimizing cells in module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+    Consolidated identical input bits for $mux cell $procmux$100044:
+      Old ports: A=2'01, B=2'11, Y=$auto$wreduce.cc:514:run$100528 [1:0]
+      New ports: A=1'0, B=1'1, Y=$auto$wreduce.cc:514:run$100528 [1]
+      New connections: $auto$wreduce.cc:514:run$100528 [0] = 1'1
+  Optimizing cells in module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Performed a total of 17 changes.
+
+9.19.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_3101'.
+Computing hashes of 14 cells of `\ist_3101'.
+Finding duplicate cells in `\ist_3101'.
+Finding identical cells in module `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Computing hashes of 331 cells of `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding duplicate cells in `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Computing hashes of 330 cells of `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding duplicate cells in `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+<suppressed ~3 debug messages>
+Finding identical cells in module `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Computing hashes of 80 cells of `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Finding duplicate cells in `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Removed a total of 1 cells.
+
+9.19.6. Executing OPT_SHARE pass.
+    Found cells that share an operand and can be merged by moving the $mux $rtl/ist_lbist_top.v:140$ternary$66116 in front of them:
+        $rtl/ist_lbist_top.v:140$logic_and$66112
+        $rtl/ist_lbist_top.v:141$logic_and$66115
+
+9.19.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+9.19.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_3101..
+Finding unused cells or wires in module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top..
+Finding unused cells or wires in module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine..
+Removed 1 unused cells and 4 unused wires.
+<suppressed ~2 debug messages>
+
+9.19.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_3101.
+Optimizing module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.
+<suppressed ~4 debug messages>
+Optimizing module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+<suppressed ~1 debug messages>
+
+9.19.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+9.19.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ist_3101..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~94 debug messages>
+
+9.19.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ist_3101.
+  Optimizing cells in module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.
+  Optimizing cells in module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Performed a total of 0 changes.
+
+9.19.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_3101'.
+Computing hashes of 14 cells of `\ist_3101'.
+Finding duplicate cells in `\ist_3101'.
+Finding identical cells in module `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Computing hashes of 325 cells of `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding duplicate cells in `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding identical cells in module `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Computing hashes of 79 cells of `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Finding duplicate cells in `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Removed a total of 0 cells.
+
+9.19.14. Executing OPT_SHARE pass.
+
+9.19.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+9.19.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_3101..
+Finding unused cells or wires in module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top..
+Finding unused cells or wires in module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine..
+Removed 0 unused cells and 5 unused wires.
+<suppressed ~2 debug messages>
+
+9.19.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_3101.
+Optimizing module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.
+Optimizing module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+
+9.19.18. Rerunning OPT passes. (Maybe there is more to do..)
+
+9.19.19. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ist_3101..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~94 debug messages>
+
+9.19.20. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ist_3101.
+  Optimizing cells in module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.
+  Optimizing cells in module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+Performed a total of 0 changes.
+
+9.19.21. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_3101'.
+Computing hashes of 14 cells of `\ist_3101'.
+Finding duplicate cells in `\ist_3101'.
+Finding identical cells in module `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Computing hashes of 325 cells of `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding duplicate cells in `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding identical cells in module `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Computing hashes of 79 cells of `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Finding duplicate cells in `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Removed a total of 0 cells.
+
+9.19.22. Executing OPT_SHARE pass.
+
+9.19.23. Executing OPT_DFF pass (perform DFF optimizations).
+
+9.19.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_3101..
+Finding unused cells or wires in module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top..
+Finding unused cells or wires in module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine..
+
+9.19.25. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_3101.
+Optimizing module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.
+Optimizing module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+
+9.19.26. Finished fast OPT passes. (There is nothing left to do.)
+
+9.20. Executing TECHMAP pass (map to technology primitives).
+
+9.20.1. Executing Verilog-2005 frontend: /share/techmap.v
+Parsing Verilog input from `/share/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+9.20.2. Continuing TECHMAP pass.
+Using template $paramod$3e92930b84a1f8e99102decb41b57db2b77e2f7a\_90_alu for cells of type $alu.
+Using template $paramod$6a42b6fefed750f8a1c58eab59479d960557103c\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $xor.
+Using extmapper simplemap for cells of type $logic_or.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $reduce_xor.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $pmux.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $adffe.
+Using extmapper simplemap for cells of type $reduce_and.
+Using extmapper simplemap for cells of type $ne.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000100000 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000100000 for cells of type $lcu.
+Using extmapper simplemap for cells of type $pos.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $and.
+Using template $paramod$fc972a7a46956c1788f3cb5257b53c8f1df2d0cc\_90_alu for cells of type $alu.
+Using template $paramod$5ccf584370207a3ccc3032757a8e590623d4de56\_90_alu for cells of type $alu.
+Using template $paramod$ba698a254f9a5947e85cbe7beae6b161eefc5386\_90_alu for cells of type $alu.
+Using template $paramod$4723f36546de75c7b865d95396fc0936b66ab54e\_90_alu for cells of type $alu.
+Using template $paramod$fbc7873bff55778c0b3173955b7e4bce1d9d6834\_90_alu for cells of type $alu.
+Using template $paramod$2116a631f856d4d4902c2618dca73dafa3b8c9c0\_90_alu for cells of type $alu.
+Using template $paramod$f956edc9fe4df758d9fdb10bfc518a364c99e75e\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $logic_and.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000001 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000001 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000100 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000100 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000010 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000010 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000001101 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001101 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000011 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000011 for cells of type $lcu.
+Using extmapper simplemap for cells of type $adff.
+No more expansions possible.
+<suppressed ~2709 debug messages>
+
+9.21. Executing OPT pass (performing simple optimizations).
+
+9.21.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_3101.
+<suppressed ~3 debug messages>
+Optimizing module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top.
+<suppressed ~2112 debug messages>
+Optimizing module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine.
+<suppressed ~1544 debug messages>
+
+9.21.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_3101'.
+Computing hashes of 36 cells of `\ist_3101'.
+Finding duplicate cells in `\ist_3101'.
+Finding identical cells in module `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Computing hashes of 2948 cells of `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding duplicate cells in `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Computing hashes of 2789 cells of `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding duplicate cells in `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Computing hashes of 2744 cells of `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding duplicate cells in `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Computing hashes of 2728 cells of `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding duplicate cells in `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Computing hashes of 2722 cells of `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding duplicate cells in `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Computing hashes of 2720 cells of `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding duplicate cells in `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Computing hashes of 2719 cells of `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+Finding duplicate cells in `$paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top'.
+<suppressed ~687 debug messages>
+Finding identical cells in module `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Computing hashes of 1341 cells of `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Finding duplicate cells in `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Computing hashes of 1164 cells of `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Finding duplicate cells in `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Computing hashes of 1129 cells of `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Finding duplicate cells in `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Computing hashes of 1124 cells of `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Finding duplicate cells in `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Computing hashes of 1123 cells of `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+Finding duplicate cells in `$paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine'.
+<suppressed ~654 debug messages>
+Removed a total of 447 cells.
+
+9.21.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+9.21.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_3101..
+Finding unused cells or wires in module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top..
+Finding unused cells or wires in module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine..
+Removed 362 unused cells and 1835 unused wires.
+<suppressed ~365 debug messages>
+
+9.21.5. Finished fast OPT passes.
+
+9.22. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `ist_3101'. Setting top module to ist_3101.
+
+9.22.1. Analyzing design hierarchy..
+Top module:  \ist_3101
+Used module:     $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top
+Used module:         $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine
+
+9.22.2. Analyzing design hierarchy..
+Top module:  \ist_3101
+Used module:     $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top
+Used module:         $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine
+Removed 0 unused modules.
+
+9.23. Printing statistics.
+
+=== ist_3101 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       61 wires
+      228 wire bits
+       52 public wires
+      219 public wire bits
+       39 ports
+      185 port bits
+       35 cells
+        4   $_AND_
+        9   $_DFFE_PN0N_
+        1   $_DFFE_PN0P_
+       11   $_DFF_PN0_
+        4   $_DFF_PN1_
+        2   $_NOT_
+        4   $_OR_
+        1 submodules
+        1   $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top
+
+=== $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1035 wires
+     3031 wire bits
+       54 public wires
+      402 public wire bits
+       37 ports
+      184 port bits
+     2477 cells
+      703   $_AND_
+      220   $_DFFE_PN0P_
+      608   $_MUX_
+      128   $_NOT_
+      644   $_OR_
+      174   $_XOR_
+        1 submodules
+        1   $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine
+
+=== $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      326 wires
+     1501 wire bits
+       19 public wires
+      241 public wire bits
+       13 ports
+      108 port bits
+     1002 cells
+      170   $_AND_
+      118   $_DFFE_PN0P_
+       13   $_DFFE_PN1P_
+      168   $_MUX_
+       49   $_NOT_
+      129   $_OR_
+      355   $_XOR_
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+     3514 ist_3101
+     2477 $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top
+     1002   $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine
+
+        +----------Count including submodules.
+        | 
+     1422 wires
+     4760 wire bits
+      125 public wires
+      862 public wire bits
+       89 ports
+      477 port bits
+        - memories
+        - memory bits
+        - processes
+     3514 cells
+      877   $_AND_
+        9   $_DFFE_PN0N_
+      339   $_DFFE_PN0P_
+       13   $_DFFE_PN1P_
+       11   $_DFF_PN0_
+        4   $_DFF_PN1_
+      776   $_MUX_
+      179   $_NOT_
+      777   $_OR_
+      529   $_XOR_
+        1 submodules
+        1   $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top
+
+9.24. Executing CHECK pass (checking for obvious problems).
+Checking module ist_3101...
+Checking module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top...
+Checking module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine...
+Found and reported 0 problems.
+
+10. Executing CHECK pass (checking for obvious problems).
+Checking module ist_3101...
+Checking module $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top...
+Checking module $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine...
+Found and reported 0 problems.
+
+11. Printing statistics.
+
+=== ist_3101 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       61 wires
+      228 wire bits
+       52 public wires
+      219 public wire bits
+       39 ports
+      185 port bits
+       35 cells
+        4   $_AND_
+        9   $_DFFE_PN0N_
+        1   $_DFFE_PN0P_
+       11   $_DFF_PN0_
+        4   $_DFF_PN1_
+        2   $_NOT_
+        4   $_OR_
+        1 submodules
+        1   $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top
+
+=== $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1035 wires
+     3031 wire bits
+       54 public wires
+      402 public wire bits
+       37 ports
+      184 port bits
+     2477 cells
+      703   $_AND_
+      220   $_DFFE_PN0P_
+      608   $_MUX_
+      128   $_NOT_
+      644   $_OR_
+      174   $_XOR_
+        1 submodules
+        1   $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine
+
+=== $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      326 wires
+     1501 wire bits
+       19 public wires
+      241 public wire bits
+       13 ports
+      108 port bits
+     1002 cells
+      170   $_AND_
+      118   $_DFFE_PN0P_
+       13   $_DFFE_PN1P_
+      168   $_MUX_
+       49   $_NOT_
+      129   $_OR_
+      355   $_XOR_
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+     3514 ist_3101
+     2477 $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top
+     1002   $paramod$f8153ae7b43cd9346f5b27f981f69f06bbc55c23\lbist_engine
+
+        +----------Count including submodules.
+        | 
+     1422 wires
+     4760 wire bits
+      125 public wires
+      862 public wire bits
+       89 ports
+      477 port bits
+        - memories
+        - memory bits
+        - processes
+     3514 cells
+      877   $_AND_
+        9   $_DFFE_PN0N_
+      339   $_DFFE_PN0P_
+       13   $_DFFE_PN1P_
+       11   $_DFF_PN0_
+        4   $_DFF_PN1_
+      776   $_MUX_
+      179   $_NOT_
+      777   $_OR_
+      529   $_XOR_
+        1 submodules
+        1   $paramod$684764890c12764e4e13694a6f2f44a5f5580eae\ist_lbist_top
+
+12. Executing Verilog-2005 frontend: rtl/ist_lane_start.v
+Parsing Verilog input from `rtl/ist_lane_start.v' to AST representation.
+Generating RTLIL representation for module `\ist_lane_start'.
+Successfully finished Verilog frontend.
+
+13. Executing HIERARCHY pass (managing design hierarchy).
+
+13.1. Analyzing design hierarchy..
+Top module:  \ist_lane_start
+
+13.2. Analyzing design hierarchy..
+Top module:  \ist_lane_start
+Removed 0 unused modules.
+
+14. Executing PROC pass (convert processes to netlists).
+
+14.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+14.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $rtl/ist_lane_start.v:23$proc$3 in module ist_lane_start.
+Removed a total of 0 dead cases.
+
+14.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 1 redundant assignment.
+Promoted 0 assignments to connections.
+
+14.4. Executing PROC_INIT pass (extract init attributes).
+
+14.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \start_arst_n in `\ist_lane_start.$rtl/ist_lane_start.v:23$proc$3'.
+
+14.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+14.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\ist_lane_start.$rtl/ist_lane_start.v:23$proc$3'.
+     1/1: $0\release_pipe[2:0]
+
+14.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+14.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\ist_lane_start.\release_pipe' using process `\ist_lane_start.$rtl/ist_lane_start.v:23$proc$3'.
+  created $adff cell `$procdff$9' with positive edge clock and positive level reset.
+
+14.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+14.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `ist_lane_start.$rtl/ist_lane_start.v:23$proc$3'.
+Cleaned up 0 empty switches.
+
+14.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_lane_start.
+<suppressed ~2 debug messages>
+
+15. Executing OPT pass (performing simple optimizations).
+
+15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_lane_start.
+
+15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_lane_start'.
+Computing hashes of 5 cells of `\ist_lane_start'.
+Finding duplicate cells in `\ist_lane_start'.
+Removed a total of 0 cells.
+
+15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ist_lane_start..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ist_lane_start.
+Performed a total of 0 changes.
+
+15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_lane_start'.
+Computing hashes of 5 cells of `\ist_lane_start'.
+Finding duplicate cells in `\ist_lane_start'.
+Removed a total of 0 cells.
+
+15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_lane_start..
+Removed 2 unused cells and 5 unused wires.
+<suppressed ~3 debug messages>
+
+15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_lane_start.
+
+15.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+15.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ist_lane_start..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+15.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ist_lane_start.
+Performed a total of 0 changes.
+
+15.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_lane_start'.
+Computing hashes of 3 cells of `\ist_lane_start'.
+Finding duplicate cells in `\ist_lane_start'.
+Removed a total of 0 cells.
+
+15.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+15.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_lane_start..
+
+15.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_lane_start.
+
+15.16. Finished fast OPT passes. (There is nothing left to do.)
+
+16. Executing CHECK pass (checking for obvious problems).
+Checking module ist_lane_start...
+Found and reported 0 problems.
+
+17. Executing SYNTH pass.
+
+17.1. Executing HIERARCHY pass (managing design hierarchy).
+
+17.1.1. Analyzing design hierarchy..
+Top module:  \ist_lane_start
+
+17.1.2. Analyzing design hierarchy..
+Top module:  \ist_lane_start
+Removed 0 unused modules.
+
+17.2. Executing PROC pass (convert processes to netlists).
+
+17.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+17.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+17.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+17.2.4. Executing PROC_INIT pass (extract init attributes).
+
+17.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+17.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+17.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+17.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+17.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+17.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+17.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+17.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_lane_start.
+
+17.3. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_lane_start.
+
+17.4. Executing CHECK pass (checking for obvious problems).
+Checking module ist_lane_start...
+Found and reported 0 problems.
+
+17.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_lane_start..
+
+17.6. Executing OPT pass (performing simple optimizations).
+
+17.6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_lane_start.
+
+17.6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_lane_start'.
+Computing hashes of 3 cells of `\ist_lane_start'.
+Finding duplicate cells in `\ist_lane_start'.
+Removed a total of 0 cells.
+
+17.6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ist_lane_start..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+17.6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ist_lane_start.
+Performed a total of 0 changes.
+
+17.6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_lane_start'.
+Computing hashes of 3 cells of `\ist_lane_start'.
+Finding duplicate cells in `\ist_lane_start'.
+Removed a total of 0 cells.
+
+17.6.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+17.6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_lane_start..
+
+17.6.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_lane_start.
+
+17.6.9. Finished fast OPT passes. (There is nothing left to do.)
+
+17.7. Executing FSM pass (extract and optimize FSM).
+
+17.7.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+17.7.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+17.7.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+17.7.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_lane_start..
+
+17.7.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+17.7.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+17.7.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+17.7.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+17.8. Executing OPT pass (performing simple optimizations).
+
+17.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_lane_start.
+
+17.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_lane_start'.
+Computing hashes of 3 cells of `\ist_lane_start'.
+Finding duplicate cells in `\ist_lane_start'.
+Removed a total of 0 cells.
+
+17.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ist_lane_start..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+17.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ist_lane_start.
+Performed a total of 0 changes.
+
+17.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_lane_start'.
+Computing hashes of 3 cells of `\ist_lane_start'.
+Finding duplicate cells in `\ist_lane_start'.
+Removed a total of 0 cells.
+
+17.8.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+17.8.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_lane_start..
+
+17.8.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_lane_start.
+
+17.8.9. Finished fast OPT passes. (There is nothing left to do.)
+
+17.9. Executing WREDUCE pass (reducing word size of cells).
+
+17.10. Executing PEEPOPT pass (run peephole optimizers).
+
+17.11. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_lane_start..
+
+17.12. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module ist_lane_start:
+  created 0 $alu and 0 $macc cells.
+
+17.13. Executing SHARE pass (SAT-based resource sharing).
+
+17.14. Executing OPT pass (performing simple optimizations).
+
+17.14.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_lane_start.
+
+17.14.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_lane_start'.
+Computing hashes of 3 cells of `\ist_lane_start'.
+Finding duplicate cells in `\ist_lane_start'.
+Removed a total of 0 cells.
+
+17.14.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ist_lane_start..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+17.14.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ist_lane_start.
+Performed a total of 0 changes.
+
+17.14.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_lane_start'.
+Computing hashes of 3 cells of `\ist_lane_start'.
+Finding duplicate cells in `\ist_lane_start'.
+Removed a total of 0 cells.
+
+17.14.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+17.14.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_lane_start..
+
+17.14.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_lane_start.
+
+17.14.9. Finished fast OPT passes. (There is nothing left to do.)
+
+17.15. Executing MEMORY pass.
+
+17.15.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+17.15.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+17.15.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+17.15.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+17.15.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+17.15.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_lane_start..
+
+17.15.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+17.15.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+17.15.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_lane_start..
+
+17.15.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+17.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_lane_start..
+
+17.17. Executing OPT pass (performing simple optimizations).
+
+17.17.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_lane_start.
+
+17.17.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_lane_start'.
+Computing hashes of 3 cells of `\ist_lane_start'.
+Finding duplicate cells in `\ist_lane_start'.
+Removed a total of 0 cells.
+
+17.17.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+17.17.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_lane_start..
+
+17.17.5. Finished fast OPT passes.
+
+17.18. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+17.19. Executing OPT pass (performing simple optimizations).
+
+17.19.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_lane_start.
+
+17.19.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_lane_start'.
+Computing hashes of 3 cells of `\ist_lane_start'.
+Finding duplicate cells in `\ist_lane_start'.
+Removed a total of 0 cells.
+
+17.19.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ist_lane_start..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+17.19.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ist_lane_start.
+Performed a total of 0 changes.
+
+17.19.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_lane_start'.
+Computing hashes of 3 cells of `\ist_lane_start'.
+Finding duplicate cells in `\ist_lane_start'.
+Removed a total of 0 cells.
+
+17.19.6. Executing OPT_SHARE pass.
+
+17.19.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+17.19.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_lane_start..
+
+17.19.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_lane_start.
+
+17.19.10. Finished fast OPT passes. (There is nothing left to do.)
+
+17.20. Executing TECHMAP pass (map to technology primitives).
+
+17.20.1. Executing Verilog-2005 frontend: /share/techmap.v
+Parsing Verilog input from `/share/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+17.20.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $logic_and.
+Using extmapper simplemap for cells of type $adff.
+No more expansions possible.
+<suppressed ~80 debug messages>
+
+17.21. Executing OPT pass (performing simple optimizations).
+
+17.21.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_lane_start.
+
+17.21.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_lane_start'.
+Computing hashes of 5 cells of `\ist_lane_start'.
+Finding duplicate cells in `\ist_lane_start'.
+Removed a total of 0 cells.
+
+17.21.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+17.21.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_lane_start..
+
+17.21.5. Finished fast OPT passes.
+
+17.22. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `ist_lane_start'. Setting top module to ist_lane_start.
+
+17.22.1. Analyzing design hierarchy..
+Top module:  \ist_lane_start
+
+17.22.2. Analyzing design hierarchy..
+Top module:  \ist_lane_start
+Removed 0 unused modules.
+
+17.23. Printing statistics.
+
+=== ist_lane_start ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        8 wires
+       10 wire bits
+        7 public wires
+        9 public wire bits
+        5 ports
+        5 port bits
+        5 cells
+        2   $_AND_
+        3   $_DFF_PN0_
+
+17.24. Executing CHECK pass (checking for obvious problems).
+Checking module ist_lane_start...
+Found and reported 0 problems.
+
+18. Executing CHECK pass (checking for obvious problems).
+Checking module ist_lane_start...
+Found and reported 0 problems.
+
+19. Printing statistics.
+
+=== ist_lane_start ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        8 wires
+       10 wire bits
+        7 public wires
+        9 public wire bits
+        5 ports
+        5 port bits
+        5 cells
+        2   $_AND_
+        3   $_DFF_PN0_
+
+20. Executing Verilog-2005 frontend: rtl/ist_scan_bridge.v
+Parsing Verilog input from `rtl/ist_scan_bridge.v' to AST representation.
+Generating RTLIL representation for module `\ist_scan_bridge'.
+Successfully finished Verilog frontend.
+
+21. Executing HIERARCHY pass (managing design hierarchy).
+
+21.1. Analyzing design hierarchy..
+Top module:  \ist_scan_bridge
+
+21.2. Analyzing design hierarchy..
+Top module:  \ist_scan_bridge
+Removed 0 unused modules.
+
+22. Executing PROC pass (convert processes to netlists).
+
+22.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+22.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+22.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+22.4. Executing PROC_INIT pass (extract init attributes).
+
+22.5. Executing PROC_ARST pass (detect async resets in processes).
+
+22.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+22.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+22.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+22.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+22.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+22.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+22.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_scan_bridge.
+
+23. Executing OPT pass (performing simple optimizations).
+
+23.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_scan_bridge.
+
+23.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_scan_bridge'.
+Computing hashes of 27 cells of `\ist_scan_bridge'.
+Finding duplicate cells in `\ist_scan_bridge'.
+Computing hashes of 26 cells of `\ist_scan_bridge'.
+Finding duplicate cells in `\ist_scan_bridge'.
+Computing hashes of 25 cells of `\ist_scan_bridge'.
+Finding duplicate cells in `\ist_scan_bridge'.
+<suppressed ~6 debug messages>
+Removed a total of 2 cells.
+
+23.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ist_scan_bridge..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~10 debug messages>
+
+23.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ist_scan_bridge.
+Performed a total of 0 changes.
+
+23.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_scan_bridge'.
+Computing hashes of 25 cells of `\ist_scan_bridge'.
+Finding duplicate cells in `\ist_scan_bridge'.
+Removed a total of 0 cells.
+
+23.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+23.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_scan_bridge..
+Removed 0 unused cells and 12 unused wires.
+<suppressed ~1 debug messages>
+
+23.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_scan_bridge.
+
+23.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+23.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ist_scan_bridge..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~10 debug messages>
+
+23.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ist_scan_bridge.
+Performed a total of 0 changes.
+
+23.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_scan_bridge'.
+Computing hashes of 25 cells of `\ist_scan_bridge'.
+Finding duplicate cells in `\ist_scan_bridge'.
+Removed a total of 0 cells.
+
+23.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+23.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_scan_bridge..
+
+23.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_scan_bridge.
+
+23.16. Finished fast OPT passes. (There is nothing left to do.)
+
+24. Executing CHECK pass (checking for obvious problems).
+Checking module ist_scan_bridge...
+Found and reported 0 problems.
+
+25. Executing SYNTH pass.
+
+25.1. Executing HIERARCHY pass (managing design hierarchy).
+
+25.1.1. Analyzing design hierarchy..
+Top module:  \ist_scan_bridge
+
+25.1.2. Analyzing design hierarchy..
+Top module:  \ist_scan_bridge
+Removed 0 unused modules.
+
+25.2. Executing PROC pass (convert processes to netlists).
+
+25.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+25.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+25.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+25.2.4. Executing PROC_INIT pass (extract init attributes).
+
+25.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+25.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+25.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+25.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+25.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+25.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+25.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+25.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_scan_bridge.
+
+25.3. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_scan_bridge.
+
+25.4. Executing CHECK pass (checking for obvious problems).
+Checking module ist_scan_bridge...
+Found and reported 0 problems.
+
+25.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_scan_bridge..
+
+25.6. Executing OPT pass (performing simple optimizations).
+
+25.6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_scan_bridge.
+
+25.6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_scan_bridge'.
+Computing hashes of 25 cells of `\ist_scan_bridge'.
+Finding duplicate cells in `\ist_scan_bridge'.
+Removed a total of 0 cells.
+
+25.6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ist_scan_bridge..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~10 debug messages>
+
+25.6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ist_scan_bridge.
+Performed a total of 0 changes.
+
+25.6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_scan_bridge'.
+Computing hashes of 25 cells of `\ist_scan_bridge'.
+Finding duplicate cells in `\ist_scan_bridge'.
+Removed a total of 0 cells.
+
+25.6.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+25.6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_scan_bridge..
+
+25.6.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_scan_bridge.
+
+25.6.9. Finished fast OPT passes. (There is nothing left to do.)
+
+25.7. Executing FSM pass (extract and optimize FSM).
+
+25.7.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+25.7.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+25.7.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+25.7.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_scan_bridge..
+
+25.7.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+25.7.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+25.7.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+25.7.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+25.8. Executing OPT pass (performing simple optimizations).
+
+25.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_scan_bridge.
+
+25.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_scan_bridge'.
+Computing hashes of 25 cells of `\ist_scan_bridge'.
+Finding duplicate cells in `\ist_scan_bridge'.
+Removed a total of 0 cells.
+
+25.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ist_scan_bridge..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~10 debug messages>
+
+25.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ist_scan_bridge.
+Performed a total of 0 changes.
+
+25.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_scan_bridge'.
+Computing hashes of 25 cells of `\ist_scan_bridge'.
+Finding duplicate cells in `\ist_scan_bridge'.
+Removed a total of 0 cells.
+
+25.8.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+25.8.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_scan_bridge..
+
+25.8.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_scan_bridge.
+
+25.8.9. Finished fast OPT passes. (There is nothing left to do.)
+
+25.9. Executing WREDUCE pass (reducing word size of cells).
+
+25.10. Executing PEEPOPT pass (run peephole optimizers).
+
+25.11. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_scan_bridge..
+
+25.12. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module ist_scan_bridge:
+  created 0 $alu and 0 $macc cells.
+
+25.13. Executing SHARE pass (SAT-based resource sharing).
+
+25.14. Executing OPT pass (performing simple optimizations).
+
+25.14.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_scan_bridge.
+
+25.14.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_scan_bridge'.
+Computing hashes of 25 cells of `\ist_scan_bridge'.
+Finding duplicate cells in `\ist_scan_bridge'.
+Removed a total of 0 cells.
+
+25.14.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ist_scan_bridge..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~10 debug messages>
+
+25.14.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ist_scan_bridge.
+Performed a total of 0 changes.
+
+25.14.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_scan_bridge'.
+Computing hashes of 25 cells of `\ist_scan_bridge'.
+Finding duplicate cells in `\ist_scan_bridge'.
+Removed a total of 0 cells.
+
+25.14.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+25.14.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_scan_bridge..
+
+25.14.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_scan_bridge.
+
+25.14.9. Finished fast OPT passes. (There is nothing left to do.)
+
+25.15. Executing MEMORY pass.
+
+25.15.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+25.15.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+25.15.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+25.15.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+25.15.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+25.15.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_scan_bridge..
+
+25.15.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+25.15.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+25.15.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_scan_bridge..
+
+25.15.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+25.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_scan_bridge..
+
+25.17. Executing OPT pass (performing simple optimizations).
+
+25.17.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_scan_bridge.
+
+25.17.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_scan_bridge'.
+Computing hashes of 25 cells of `\ist_scan_bridge'.
+Finding duplicate cells in `\ist_scan_bridge'.
+Removed a total of 0 cells.
+
+25.17.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+25.17.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_scan_bridge..
+
+25.17.5. Finished fast OPT passes.
+
+25.18. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+25.19. Executing OPT pass (performing simple optimizations).
+
+25.19.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_scan_bridge.
+
+25.19.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_scan_bridge'.
+Computing hashes of 25 cells of `\ist_scan_bridge'.
+Finding duplicate cells in `\ist_scan_bridge'.
+Removed a total of 0 cells.
+
+25.19.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ist_scan_bridge..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~10 debug messages>
+
+25.19.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ist_scan_bridge.
+Performed a total of 0 changes.
+
+25.19.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_scan_bridge'.
+Computing hashes of 25 cells of `\ist_scan_bridge'.
+Finding duplicate cells in `\ist_scan_bridge'.
+Removed a total of 0 cells.
+
+25.19.6. Executing OPT_SHARE pass.
+
+25.19.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+25.19.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_scan_bridge..
+
+25.19.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_scan_bridge.
+
+25.19.10. Finished fast OPT passes. (There is nothing left to do.)
+
+25.20. Executing TECHMAP pass (map to technology primitives).
+
+25.20.1. Executing Verilog-2005 frontend: /share/techmap.v
+Parsing Verilog input from `/share/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+25.20.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $reduce_xor.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $logic_and.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $logic_or.
+No more expansions possible.
+<suppressed ~102 debug messages>
+
+25.21. Executing OPT pass (performing simple optimizations).
+
+25.21.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ist_scan_bridge.
+<suppressed ~2 debug messages>
+
+25.21.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ist_scan_bridge'.
+Computing hashes of 41 cells of `\ist_scan_bridge'.
+Finding duplicate cells in `\ist_scan_bridge'.
+Removed a total of 0 cells.
+
+25.21.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+25.21.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ist_scan_bridge..
+Removed 0 unused cells and 8 unused wires.
+<suppressed ~1 debug messages>
+
+25.21.5. Finished fast OPT passes.
+
+25.22. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `ist_scan_bridge'. Setting top module to ist_scan_bridge.
+
+25.22.1. Analyzing design hierarchy..
+Top module:  \ist_scan_bridge
+
+25.22.2. Analyzing design hierarchy..
+Top module:  \ist_scan_bridge
+Removed 0 unused modules.
+
+25.23. Printing statistics.
+
+=== ist_scan_bridge ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       42 wires
+       60 wire bits
+       20 public wires
+       35 public wire bits
+       16 ports
+       30 port bits
+       41 cells
+        8   $_AND_
+       10   $_MUX_
+        8   $_NOT_
+       10   $_OR_
+        5   $_XOR_
+
+25.24. Executing CHECK pass (checking for obvious problems).
+Checking module ist_scan_bridge...
+Found and reported 0 problems.
+
+26. Executing CHECK pass (checking for obvious problems).
+Checking module ist_scan_bridge...
+Found and reported 0 problems.
+
+27. Printing statistics.
+
+=== ist_scan_bridge ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       42 wires
+       60 wire bits
+       20 public wires
+       35 public wire bits
+       16 ports
+       30 port bits
+       41 cells
+        8   $_AND_
+       10   $_MUX_
+        8   $_NOT_
+       10   $_OR_
+        5   $_XOR_
+
+End of script. Logfile hash: 13066a799c, time: 57.00s, user: 57.01s, system: 0.00s
+Yosys 0.71 (git sha1 b4c586fd3, Release, Clang /workspace/YoWASP/yosys/wasi-sdk-33.0-x86_64-linux/share/cmake/../..//bin/clang++ 22.1.0)
+Time spent: 66% 9x hierarchy (37 sec), 31% 11x read_verilog (18 sec), ...

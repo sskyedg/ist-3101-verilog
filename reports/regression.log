@@ -1,0 +1,16 @@
+Hookup example elaborated
+tb 36/36 PASS
+tb_restart 15/15 PASS
+tb_photo 13/13 PASS
+tb_lane 9/9 PASS
+tb_short 1/1 PASS
+tb_top 9/9 PASS
+tb_fast_top 1/1 PASS
+tb_lock 13/13 PASS
+tb_apb 10/10 PASS
+tb_status 10/10 PASS
+tb_cpu 8/8 PASS
+tb_old_timeout 1/1 PASS
+tb_leaf 10/10 PASS
+C00: 1546 leaf edges checked against SYS40 schedule
+C8 decoder checked against APB and boot logs

@@ -1,0 +1,33 @@
+read_verilog rtl/lbist_engine.v rtl/ist_lbist_top.v rtl/ist_3101.v
+chparam -set GOLD_VALID 1 -set PATTERNS 8 -set SEED 449753100 -set LOCK_MAX 2048 -set WAIT_MAX 10 -set SCAN_MAX 71 -set GOLD_X 2143959379 -set GOLD_Y 2143959379 ist_3101
+hierarchy -check -top ist_3101
+proc
+opt
+check -assert
+select -assert-none t:$dlatch
+synth -noabc -top ist_3101
+check -assert
+stat
+
+
+design -reset
+read_verilog rtl/ist_lane_start.v
+hierarchy -check -top ist_lane_start
+proc
+opt
+check -assert
+select -assert-none t:$dlatch
+synth -noabc -top ist_lane_start
+check -assert
+stat
+
+design -reset
+read_verilog rtl/ist_scan_bridge.v
+hierarchy -check -top ist_scan_bridge
+proc
+opt
+check -assert
+select -assert-none t:$dlatch
+synth -noabc -top ist_scan_bridge
+check -assert
+stat

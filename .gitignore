@@ -1,0 +1,14 @@
+# Local simulation outputs and editor files
+__pycache__/
+*.py[cod]
+*.vvp
+/*.vcd
+/leaf_edges.csv
+/edges.csv
+*.shm/
+xcelium.d/
+INCA_libs/
+*.history
+*.swp
+.DS_Store
+Thumbs.db

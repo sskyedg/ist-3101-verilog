@@ -1,0 +1,20 @@
+read_verilog rtl/ist_status40.v
+hierarchy -check -top ist_status40_src
+proc
+opt
+check -assert
+select -assert-none t:$dlatch
+synth -noabc -top ist_status40_src
+check -assert
+stat
+
+design -reset
+read_verilog rtl/ist_status40.v
+hierarchy -check -top ist_status40_rx
+proc
+opt
+check -assert
+select -assert-none t:$dlatch
+synth -noabc -top ist_status40_rx
+check -assert
+stat
